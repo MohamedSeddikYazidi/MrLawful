@@ -81,7 +81,7 @@ def evaluate(gold: list[dict]) -> dict:
     in_corpus = [q for q in gold if q["gold_articles"]]
     results = {}
     for name, which, mode, use_rerank, use_rewrite in SETUPS:
-        if which not in retrievers or (use_rewrite and not can_rewrite(in_corpus)):
+        if which not in retrievers or (use_rewrite and not can_rewrite(gold)):
             logging.warning("skipping %s (index or LLM rewrite unavailable)", name)
             continue
         per_q, top_scores = [], []

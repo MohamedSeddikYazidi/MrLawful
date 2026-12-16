@@ -92,7 +92,10 @@ def score(q: dict, answer: str, not_found: bool, docs: list[dict], texts: dict[s
            "cites_gold": float(any(a in q["gold_articles"] for a in generate.citations(answer)))}
     if not_found:                                    # no claim made: nothing for the judge to read
         return row | {"faithfulness": None, "correctness": 1, "relevance": 1, "citation_ok": None}
-    return row | judge(q, answer, docs, texts)
+    verdict = judge(q, answer, docs, texts)
+    if not docs:  # faithfulness to retrieved articles is undefined without retrieval (no-RAG)
+        verdict["faithfulness"] = None
+    return row | verdict
 
 
 def answer_all(system: str, gold: list[dict]) -> list[dict]:
