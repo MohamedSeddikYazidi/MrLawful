@@ -1,0 +1,154 @@
+held-out: 12 articles, 15 questions; + same text as a held-out article: constitution_2022:37
+training articles: ar=1001, fr=907
+citizen questions: 108 cached, asking the LLM for 773 articles
+  [1/773] code_statut_personnel:59     Si mon ex‑époux veut garder notre fille de 4 ans mais il n’est pas son père biologique, est‑ce que je peux m’y
+  [2/773] code_statut_personnel:6      Si ma fille veut se marier mais son père refuse, que peut‑elle faire ? | إذا ابنتي تريد الزواج ووالدها يرفض، م
+groq connection error (ConnectionError), retrying
+groq connection error (ConnectionError), retrying
+groq connection error (ConnectionError), retrying
+groq connection error (ConnectionError), retrying
+groq connection error (ConnectionError), retrying
+groq connection error (ConnectionError), retrying
+groq: retries exhausted
+  code_statut_personnel:60: groq: retries exhausted; waiting 30s
+  [3/773] code_statut_personnel:60     Si mon père veut que je reste chez lui la nuit mais ma mère veut que j'aille chez elle, qui décide? | إذا كان 
+  [4/773] code_statut_personnel:61     Si je déménage à 200 km de la maison de mon ex‑époux, est‑ce que je perds le droit de garder mon enfant ? | إذ
+  [5/773] code_statut_personnel:62     Si ma femme garde notre fils et je veux l’emmener à l’étranger, est‑ce que j’ai besoin de son accord ? | إذا ك
+  [6/773] code_statut_personnel:64     Si je ne peux plus m’occuper de mon enfant parce que je travaille trop, est‑ce que je peux abandonner la garde
+  [7/773] code_statut_personnel:65     Si je garde le bébé de ma sœur, est‑ce que je peux être payée seulement pour la lessive et la cuisine ? | إذا 
+  [8/773] code_statut_personnel:66     Si mon ex‑époux garde notre fils chez lui, est‑ce que je peux aller le voir chez lui sans qu’il me l’interdise
+  [9/773] code_statut_personnel:69     Si ma femme a eu un bébé alors que je suis parti du pays pendant plus d’un an, est‑ce que cet enfant sera reco
+  [10/773] code_statut_personnel:7      Si mon frère a un problème mental, est‑ce que son mariage sera valable seulement s’il a donné son accord ? | إ
+  [11/773] code_statut_personnel:70     Si je reconnais être le père d’un bébé dont la mère n’est pas la mienne, est‑ce que mon aveu vaut si on prouve
+  [12/773] code_statut_personnel:71     Si ma femme a accouché six mois après notre mariage, est‑ce que je suis considéré comme le père de l'enfant ? 
+  [13/773] code_statut_personnel:73     Si mon oncle veut me réclamer une part d'héritage parce que j'ai reconnu être son neveu, est‑ce que ça compte 
+  [14/773] code_statut_personnel:74     Si mon père a reconnu mon frère comme son fils puis l’a renié, que se passe‑t‑il si mon frère meurt avant mon 
+  [15/773] code_statut_personnel:75     Si mon mari dit que le bébé que j’ai eu pendant notre mariage n’est pas le sien, est‑ce que je peux le prouver
+groq rate limited, waiting 2s (attempt 1/6)
+  [16/773] code_statut_personnel:76     Si mon mari découvre qu'il n'est pas le père de mon enfant, est‑ce qu'on peut les séparer définitivement ? | إ
+groq rate limited, waiting 2s (attempt 1/6)
+  [17/773] code_statut_personnel:8      Si mon fils de 16 ans veut se marier, qui doit donner son accord ? | إذا كان ابني البالغ ١٦ سنة يريد الزواج، م
+  [18/773] code_statut_personnel:80     Si je trouve un bébé abandonné et que je le garde, que se passe-t-il à ses biens s’il n’a pas de famille ? | إ
+groq rate limited, waiting 6s (attempt 1/6)
+  [19/773] code_statut_personnel:82     Si mon frère a disparu pendant la guerre, combien de temps le juge peut‑il me laisser espérer qu’il revienne a
+groq rate limited, waiting 5s (attempt 1/6)
+  [20/773] code_statut_personnel:83     Si mon frère a disparu depuis longtemps et n’a pas de représentant légal, qui va s’occuper de ses biens en att
+groq rate limited, waiting 4s (attempt 1/6)
+  [21/773] code_statut_personnel:86     Si mon frère et ma sœur meurent dans le même accident et on ne sait pas qui est mort en premier, qui hérite de
+groq rate limited, waiting 5s (attempt 1/6)
+  [22/773] code_statut_personnel:87     Si mon père décède et laisse des dettes, est-ce que je dois d'abord payer les frais d'obsèques avant de rembou
+groq rate limited, waiting 4s (attempt 1/6)
+  [23/773] code_statut_personnel:88     (no valid question, will retry next run)
+groq rate limited, waiting 3s (attempt 1/6)
+  [24/773] code_statut_personnel:9      Si je veux me marier avec mon/ma partenaire sans passer par un notaire, est‑ce que c’est autorisé ? | هل يمكنن
+groq rate limited, waiting 5s (attempt 1/6)
+  [25/773] code_statut_personnel:90     Si mon père meurt et que je n’ai pas de sœur, est‑ce que je peux hériter de tout son argent ? | إذا توفي والدي
+groq rate limited, waiting 5s (attempt 1/6)
+  [26/773] code_statut_personnel:91     Si mon père décède et laisse une maison, qui a le droit de la recevoir avant les autres membres de la famille?
+groq rate limited, waiting 6s (attempt 1/6)
+  [27/773] code_statut_personnel:93     Si mon mari décède et que je n’ai pas d’enfants, qui peut hériter de la moitié de ses biens ? | إذا توفي زوجي 
+groq rate limited, waiting 2s (attempt 1/6)
+  [28/773] code_statut_personnel:94     Si mon mari meurt et il n’a pas d’enfants, est‑ce que je peux toucher le quart de sa succession ? | إذا توفي ز
+groq rate limited, waiting 3s (attempt 1/6)
+  [29/773] code_statut_personnel:96     Si mon père décède et il n’a laissé que deux filles, est‑ce que je peux hériter de la part des deux‑tiers ? | 
+groq rate limited, waiting 4s (attempt 1/6)
+  [30/773] code_statut_personnel:97     Si ma mère décède et que je n’ai pas d’enfants, mais j’ai deux frères, est‑elle quand même héritière du tiers 
+groq rate limited, waiting 8s (attempt 1/6)
+  [31/773] code_statut_personnel:98     Si mon père décède et qu’il n’a laissé que ma petite‑sœur et mon neveu du côté du fils, est‑ce que mon père a 
+groq rate limited, waiting 5s (attempt 1/6)
+  [32/773] code_statut_personnel:99     Si mon père décède et il n’a laissé que son fils et son petit‑fils, est‑ce que je reçois une part du sixième ?
+groq rate limited, waiting 3s (attempt 1/6)
+  [33/773] code_travail:1               Quand est‑ce que les nouvelles règles du travail commenceront à s’appliquer ? | متى تبدأ القوانين الجديدة للشغ
+groq rate limited, waiting 3s (attempt 1/6)
+  [34/773] code_travail:10              Si mon patron me demande de faire une tâche précise et je ne le fais pas parce que je n’ai pas d’excuse valabl
+groq rate limited, waiting 3s (attempt 1/6)
+  [35/773] code_travail:100             Si mon magasin vend des produits alimentaires, est‑ce que je peux choisir le jour de repos de mes employés ou 
+  [36/773] code_travail:101             Si je travaille dans une mine loin de la ville, est‑ce que mon patron peut me donner tous mes jours de repos d
+groq rate limited, waiting 6s (attempt 1/6)
+  [37/773] code_travail:102             Si mon patron me dit que je ne travaille pas aujourd'hui à cause du vent, est‑ce que je perds mon jour de repo
+groq rate limited, waiting 2s (attempt 1/6)
+  [38/773] code_travail:103             Si je travaille dans une ferme qui ne fonctionne que pendant l'été, est‑ce que mon patron peut me faire travai
+groq rate limited, waiting 4s (attempt 1/6)
+  [39/773] code_travail:104             Si mon patron veut qu’on travaille le dimanche parce qu’on a beaucoup de travail, est‑ce qu’il peut annuler mo
+groq rate limited, waiting 8s (attempt 1/6)
+  [40/773] code_travail:105             Si mon patron veut changer les jours de repos de mon magasin chaque semaine, doit‑il m’avertir à l’avance ? Et
+groq rate limited, waiting 5s (attempt 1/6)
+  [41/773] code_travail:106             Mon patron veut que je travaille le vendredi, mais j’ai besoin d’un jour de repos. Est‑ce que je peux refuser 
+groq rate limited, waiting 4s (attempt 1/6)
+  [42/773] code_travail:107             Si mon patron me dit de travailler le jour de l'Aïd, est‑ce que je dois être payé même si je ne travaille pas 
+groq rate limited, waiting 5s (attempt 1/6)
+  [43/773] code_travail:108             Si mon patron me fait arrêter de travailler pendant quelques jours à cause d'un manque de travail, est-ce que 
+groq rate limited, waiting 3s (attempt 1/6)
+  [44/773] code_travail:109             Si je travaille le jour de l'Aïd et que mon patron ne me paie pas d'heure supplémentaire, est-ce que je dois r
+groq rate limited, waiting 4s (attempt 1/6)
+  [45/773] code_travail:11              Si mon patron me prête un tournevis pour réparer une machine, je dois le rendre à la fin de la journée ou si j
+groq rate limited, waiting 4s (attempt 1/6)
+  [46/773] code_travail:110             Si je travaille le jour d’une fête officielle et que je ne suis pas payé ce jour‑là, est‑ce que je peux récupé
+groq rate limited, waiting 4s (attempt 1/6)
+  [47/773] code_travail:111             Est‑ce que je peux faire travailler mon fils de 16 ans dans mon atelier pendant les jours fériés ? | هل يمكنني
+groq rate limited, waiting 3s (attempt 1/6)
+  [48/773] code_travail:112             Si je travaille depuis six mois chez le même patron, combien de jours de congé payé puis-je demander chaque mo
+groq rate limited, waiting 2s (attempt 1/6)
+  [49/773] code_travail:113             Si je travaille depuis plus d’un mois chez le même patron, combien de jours de repos puis‑je demander avant le
+  [50/773] code_travail:114             Si je travaille depuis plus de six mois, est-ce que je compte déjà les 26 jours de congés comme des jours de t
+groq rate limited, waiting 9s (attempt 1/6)
+  [51/773] code_travail:115             Si je travaille chez le même patron depuis 12 ans, est‑ce que j’ai droit à des jours de congé supplémentaires 
+groq rate limited, waiting 5s (attempt 1/6)
+  [52/773] code_travail:116             Si je commence mon travail le 1er janvier, est‑ce que je compte déjà une année de congés? | إذا بدأت خدمتي في 
+groq rate limited, waiting 4s (attempt 1/6)
+  [53/773] code_travail:117             Si je commence mon travail le 1er juin, est‑ce que je peux prendre mes congés annuels avant le 31 octobre même
+groq rate limited, waiting 9s (attempt 1/6)
+  [54/773] code_travail:118             Si mon patron ferme le magasin pendant plus de six jours de mes congés, est-ce que je dois être payé en plus ?
+  [55/773] code_travail:12              Si mon patron me demande de transporter des caisses et qu’une des caisses se casse à cause d’un accident de la
+groq rate limited, waiting 10s (attempt 1/6)
+  [56/773] code_travail:120             Si mon patron me licencie avant que j’aie pu prendre tous mes jours de congé, est-ce que je recevrai une compe
+groq rate limited, waiting 10s (attempt 1/6)
+  [57/773] code_travail:121             Si mon patron ne me paie pas les indemnités de congé quand je quitte mon travail après plusieurs mois, est‑ce 
+groq rate limited, waiting 4s (attempt 1/6)
+  [58/773] code_travail:122             Si ma femme vient d'accoucher, est‑ce que je peux prendre un jour de congé payé ? | إذا ولدت زوجتي، هل يمكنني 
+groq rate limited, waiting 5s (attempt 1/6)
+  [59/773] code_travail:123             Si je commence à travailler en janvier et que je travaille sans interruption pendant six mois, combien de jour
+groq rate limited, waiting 4s (attempt 1/6)
+  [60/773] code_travail:124             Si je prends 15 jours de congé, est‑ce que je dois les prendre avant la fin de l'année qui suit le jour où j’a
+groq rate limited, waiting 6s (attempt 1/6)
+  [61/773] code_travail:125             Si je prends mon congé annuel en deux fois, est‑ce que je peux le diviser en journées de un ou deux jours sans
+groq rate limited, waiting 2s (attempt 1/6)
+  [62/773] code_travail:126             Mon patron veut que je parte en congé, mais il ne m’a pas prévenu à l’avance. Est‑ce que je peux lui demander 
+  [63/773] code_travail:127             Si je prends des congés payés, comment on calcule le montant que je vais recevoir chaque jour ? | كيف يتم حساب
+groq rate limited, waiting 5s (attempt 1/6)
+  [64/773] code_travail:128             Si mon patron me licencie après 7 mois de travail et que je n’ai pas encore pris mes congés payés, est-ce que 
+groq rate limited, waiting 6s (attempt 1/6)
+  [65/773] code_travail:129             Si mon patron me donne plus de jours de congé payés que le minimum légal, est‑ce que les règles de mon entrepr
+  [66/773] code_travail:13              Si j’ai perdu la clé du bureau que mon patron m’a confiée, est‑ce que je peux être tenu responsable si elle di
+groq rate limited, waiting 5s (attempt 1/6)
+  [67/773] code_travail:130             Mon patron ne m’a jamais donné le tableau des dates de vacances, comment savoir quand je peux prendre mes cong
+groq rate limited, waiting 4s (attempt 1/6)
+  [68/773] code_travail:131             Si mon patron me propose de renoncer à mes congés en échange d’une prime, est‑ce que c’est légal ? | إذا عرض ع
+groq rate limited, waiting 4s (attempt 1/6)
+  [69/773] code_travail:132             Si mon contrat se termine le 30 juin, est‑ce que mon patron doit me donner mes congés avant le 23 juin ? | إذا
+groq rate limited, waiting 5s (attempt 1/6)
+  [70/773] code_travail:133             Si mon patron me fait travailler pendant mes vacances payées, est‑ce que je perds mon droit au congé légal? | 
+groq rate limited, waiting 9s (attempt 1/6)
+  [71/773] code_travail:134             Si mon patron veut me payer à la pièce pour mon travail de couture, est‑ce que je peux accepter même si le sal
+groq rate limited, waiting 5s (attempt 1/6)
+  [72/773] code_travail:137             Comment je peux savoir si mon petit jardin à la campagne a besoin d’une autorisation spéciale pour travailler 
+groq rate limited, waiting 2s (attempt 1/6)
+  [73/773] code_travail:138             Si je cueille des fruits dans le champ de mon voisin pour les manger chez moi, est‑ce que je dois payer quelqu
+groq: rate limit / quota exhausted (server asked to wait 121s)
+  code_travail:139: groq: rate limit / quota exhausted (server asked to wait 121s); waiting 30s
+groq rate limited, waiting 93s (attempt 1/6)
+  [74/773] code_travail:139             Si mon patron me paie en dinars mais que je veux être payé en euros, est‑ce que c’est autorisé ? | هل يمكن لصا
+groq: rate limit / quota exhausted (server asked to wait 849s)
+  code_travail:14: groq: rate limit / quota exhausted (server asked to wait 849s); waiting 30s
+groq: rate limit / quota exhausted (server asked to wait 838s)
+  code_travail:14: groq: rate limit / quota exhausted (server asked to wait 838s); waiting 120s
+groq: rate limit / quota exhausted (server asked to wait 698s)
+  code_travail:14: groq: rate limit / quota exhausted (server asked to wait 698s); waiting 300s
+groq: rate limit / quota exhausted (server asked to wait 191s)
+  code_travail:14: groq: rate limit / quota exhausted (server asked to wait 191s); waiting 600s
+  [76/773] code_travail:140             Si je travaille à l'heure dans une petite entreprise, à quelle fréquence mon patron doit‑il me payer ? | إذا ك
+  [77/773] code_travail:141             Si je suis payé chaque mois et que mon patron ferme l’usine pendant les fêtes, est‑ce que mon salaire sera réd
+groq: rate limit / quota exhausted (server asked to wait 356s)
+  code_travail:142: groq: rate limit / quota exhausted (server asked to wait 356s); waiting 30s
+groq: rate limit / quota exhausted (server asked to wait 495s)
+  code_travail:142: groq: rate limit / quota exhausted (server asked to wait 495s); waiting 120s

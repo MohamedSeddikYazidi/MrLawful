@@ -1,0 +1,3150 @@
+{
+ "run_name": "baseline_no_expand",
+ "model": "intfloat/multilingual-e5-small",
+ "expand": false,
+ "transliterate": true,
+ "results": {
+  "vector": {
+   "overall": {
+    "Recall@1": 0.133,
+    "Recall@5": 0.506,
+    "MRR": 0.308,
+    "n": 60
+   },
+   "by_language": {
+    "ar": {
+     "Recall@1": 0.125,
+     "Recall@5": 0.375,
+     "MRR": 0.25,
+     "n": 8
+    },
+    "derja": {
+     "Recall@1": 0.161,
+     "Recall@5": 0.387,
+     "MRR": 0.247,
+     "n": 31
+    },
+    "fr": {
+     "Recall@1": 0.095,
+     "Recall@5": 0.73,
+     "MRR": 0.421,
+     "n": 21
+    }
+   },
+   "by_type": {
+    "cross_lingual": {
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0,
+     "n": 1
+    },
+    "multi_article": {
+     "Recall@1": 0.333,
+     "Recall@5": 0.611,
+     "MRR": 0.667,
+     "n": 3
+    },
+    "simple": {
+     "Recall@1": 0.137,
+     "Recall@5": 0.529,
+     "MRR": 0.309,
+     "n": 51
+    },
+    "version_change": {
+     "Recall@1": 0.0,
+     "Recall@5": 0.3,
+     "MRR": 0.14,
+     "n": 5
+    }
+   },
+   "by_law": {
+    "code_statut_personnel": {
+     "Recall@1": 0.125,
+     "Recall@5": 0.531,
+     "MRR": 0.312,
+     "n": 16
+    },
+    "code_travail": {
+     "Recall@1": 0.0,
+     "Recall@5": 0.389,
+     "MRR": 0.197,
+     "n": 15
+    },
+    "constitution_2014": {
+     "Recall@1": 0.0,
+     "Recall@5": 0.318,
+     "MRR": 0.132,
+     "n": 11
+    },
+    "constitution_2022": {
+     "Recall@1": 0.375,
+     "Recall@5": 0.75,
+     "MRR": 0.51,
+     "n": 8
+    },
+    "loi_2004_63": {
+     "Recall@1": 0.3,
+     "Recall@5": 0.65,
+     "MRR": 0.5,
+     "n": 10
+    }
+   },
+   "rows": [
+    {
+     "id": "c14_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:9",
+      "constitution_2022:6",
+      "constitution_2022:2",
+      "constitution_2014:147",
+      "constitution_2022:5"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "c14_02",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:46",
+      "constitution_2014:65",
+      "constitution_2022:51",
+      "constitution_2022:138",
+      "constitution_2022:39"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "c14_03",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:9",
+      "constitution_2022:37",
+      "constitution_2022:141",
+      "constitution_2014:31",
+      "constitution_2022:26"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.25
+    },
+    {
+     "id": "c14_04",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:9",
+      "constitution_2022:2",
+      "constitution_2014:79",
+      "constitution_2022:99",
+      "constitution_2022:102"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "c22_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:1",
+      "constitution_2014:1",
+      "constitution_2014:73",
+      "constitution_2022:2",
+      "constitution_2022:93"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "csp_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "constitution_2022:11",
+      "code_travail:4",
+      "constitution_2022:1",
+      "code_travail:258",
+      "constitution_2022:9"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_02",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:157",
+      "code_statut_personnel:99",
+      "code_statut_personnel:153",
+      "code_statut_personnel:198",
+      "code_statut_personnel:108"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_03",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_travail:347",
+      "code_statut_personnel:11",
+      "constitution_2022:1",
+      "code_statut_personnel:6",
+      "code_statut_personnel:29"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_04",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:53",
+      "code_statut_personnel:99",
+      "code_statut_personnel:18",
+      "code_statut_personnel:14",
+      "code_statut_personnel:19"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_05",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:205",
+      "code_statut_personnel:29",
+      "code_statut_personnel:133",
+      "code_statut_personnel:144",
+      "code_statut_personnel:57"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "dp_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:9",
+      "loi_2004_63:1",
+      "loi_2004_63:76",
+      "loi_2004_63:63",
+      "loi_2004_63:47"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "dp_02",
+     "language": "fr",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:8",
+      "loi_2004_63:27",
+      "loi_2004_63:9",
+      "loi_2004_63:30",
+      "loi_2004_63:3"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "ct_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:445",
+      "code_statut_personnel:99",
+      "code_travail:141",
+      "code_travail:124",
+      "code_travail:110"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "ct_02",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_statut_personnel:30",
+      "code_statut_personnel:88",
+      "constitution_2022:107",
+      "code_travail:14 ter",
+      "code_statut_personnel:168"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.5,
+     "MRR": 0.25
+    },
+    {
+     "id": "ct_03",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:103",
+      "code_statut_personnel:35",
+      "code_travail:65",
+      "code_travail:349",
+      "code_travail:84"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q016",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:175",
+      "code_travail:122",
+      "code_travail:132",
+      "code_travail:21",
+      "code_travail:412"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q017",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:410",
+      "code_travail:351",
+      "code_statut_personnel:99",
+      "code_travail:398",
+      "code_statut_personnel:83"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q018",
+     "language": "ar",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:114",
+      "code_travail:79",
+      "code_travail:115",
+      "code_travail:105",
+      "code_travail:90"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q019",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_statut_personnel:193",
+      "code_travail:84",
+      "constitution_2022:107",
+      "code_travail:72",
+      "constitution_2022:102"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q020",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:56",
+      "code_travail:64",
+      "code_travail:124",
+      "code_travail:4",
+      "code_travail:112"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q021",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_statut_personnel:193",
+      "code_statut_personnel:99",
+      "code_statut_personnel:111",
+      "code_statut_personnel:197",
+      "code_travail:186"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q022",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_statut_personnel:157",
+      "code_travail:4",
+      "constitution_2022:11",
+      "code_travail:77",
+      "code_travail:53"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.2
+    },
+    {
+     "id": "q023",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:101",
+      "code_travail:95",
+      "code_travail:110",
+      "code_travail:97",
+      "code_travail:125"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q024",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_statut_personnel:203",
+      "code_travail:376",
+      "code_statut_personnel:65",
+      "code_travail:4",
+      "code_travail:385"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q025",
+     "language": "ar",
+     "type": "cross_lingual",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:23 bis",
+      "code_travail:2",
+      "code_travail:22",
+      "code_statut_personnel:88",
+      "code_travail:166"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q026",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:353",
+      "code_statut_personnel:99",
+      "code_statut_personnel:206",
+      "code_travail:412",
+      "code_travail:350"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q027",
+     "language": "fr",
+     "type": "multi_article",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:211",
+      "code_travail:112",
+      "code_travail:4",
+      "code_travail:124",
+      "code_travail:128"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.3333333333333333,
+     "MRR": 0.5
+    },
+    {
+     "id": "q028",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:9",
+      "code_statut_personnel:3",
+      "code_statut_personnel:11",
+      "code_statut_personnel:4",
+      "code_statut_personnel:29"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q029",
+     "language": "ar",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:32",
+      "code_statut_personnel:30",
+      "code_statut_personnel:21",
+      "code_statut_personnel:69",
+      "code_statut_personnel:53"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q030",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:33",
+      "code_statut_personnel:197",
+      "code_statut_personnel:193",
+      "code_statut_personnel:99",
+      "code_statut_personnel:146"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q031",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:50",
+      "code_statut_personnel:99",
+      "code_statut_personnel:46",
+      "code_travail:4",
+      "code_statut_personnel:52"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.3333333333333333
+    },
+    {
+     "id": "q032",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:50",
+      "code_travail:55",
+      "code_statut_personnel:49",
+      "code_travail:121",
+      "code_statut_personnel:51"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q033",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:138",
+      "code_statut_personnel:99",
+      "code_statut_personnel:111",
+      "code_statut_personnel:154",
+      "code_statut_personnel:193"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q034",
+     "language": "ar",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:95",
+      "code_statut_personnel:97",
+      "code_statut_personnel:151",
+      "code_statut_personnel:144",
+      "code_statut_personnel:27"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q035",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "constitution_2014:54",
+      "constitution_2022:59",
+      "code_statut_personnel:157",
+      "constitution_2014:53",
+      "constitution_2022:89"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.5,
+     "MRR": 0.3333333333333333
+    },
+    {
+     "id": "q036",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:8",
+      "code_statut_personnel:99",
+      "code_statut_personnel:154",
+      "code_statut_personnel:79",
+      "code_statut_personnel:136"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.3333333333333333
+    },
+    {
+     "id": "q037",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_travail:13",
+      "code_statut_personnel:56",
+      "code_travail:132",
+      "code_statut_personnel:53 bis",
+      "constitution_2022:21"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q038",
+     "language": "fr",
+     "type": "multi_article",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:9",
+      "code_statut_personnel:31",
+      "code_statut_personnel:32",
+      "code_statut_personnel:30",
+      "constitution_2022:64"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q039",
+     "language": "fr",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:9",
+      "loi_2004_63:28",
+      "loi_2004_63:8",
+      "loi_2004_63:49",
+      "loi_2004_63:47"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q040",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:69",
+      "loi_2004_63:72",
+      "loi_2004_63:8",
+      "code_travail:67",
+      "code_travail:298"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q041",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "code_travail:315",
+      "loi_2004_63:76",
+      "constitution_2014:79",
+      "loi_2004_63:37",
+      "loi_2004_63:72"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q042",
+     "language": "ar",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:67",
+      "loi_2004_63:9",
+      "loi_2004_63:47",
+      "loi_2004_63:23",
+      "loi_2004_63:76"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q043",
+     "language": "fr",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:63",
+      "loi_2004_63:14",
+      "loi_2004_63:65",
+      "loi_2004_63:62",
+      "loi_2004_63:66"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q044",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "constitution_2022:123",
+      "loi_2004_63:47",
+      "constitution_2022:77",
+      "loi_2004_63:14",
+      "code_statut_personnel:172"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q045",
+     "language": "fr",
+     "type": "multi_article",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:50",
+      "loi_2004_63:90",
+      "code_travail:368",
+      "loi_2004_63:51",
+      "loi_2004_63:47"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 0.5,
+     "MRR": 1.0
+    },
+    {
+     "id": "q046",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:72",
+      "code_statut_personnel:79",
+      "loi_2004_63:19",
+      "loi_2004_63:37",
+      "loi_2004_63:76"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q047",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2014:53",
+      "constitution_2014:74",
+      "constitution_2022:141",
+      "constitution_2022:89",
+      "constitution_2022:58"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.25
+    },
+    {
+     "id": "q048",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:41",
+      "constitution_2022:131",
+      "constitution_2022:120",
+      "code_travail:228",
+      "constitution_2022:117"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q049",
+     "language": "ar",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:44",
+      "constitution_2022:1",
+      "constitution_2014:1",
+      "constitution_2014:39",
+      "constitution_2022:30"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q050",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2014:44",
+      "constitution_2022:43",
+      "constitution_2014:38",
+      "constitution_2014:45",
+      "code_travail:14 quater"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q051",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2014:53",
+      "constitution_2022:59",
+      "constitution_2022:60",
+      "constitution_2022:58",
+      "code_travail:65"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q052",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2014:25",
+      "constitution_2022:30",
+      "constitution_2022:31",
+      "constitution_2022:43",
+      "constitution_2022:2"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.3333333333333333
+    },
+    {
+     "id": "q053",
+     "language": "ar",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:88",
+      "constitution_2014:75",
+      "constitution_2022:94",
+      "constitution_2014:147",
+      "constitution_2022:100"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q054",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:9",
+      "constitution_2014:38",
+      "constitution_2022:28",
+      "constitution_2022:43",
+      "constitution_2022:141"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q055",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "code_travail:346",
+      "code_statut_personnel:178",
+      "code_travail:65",
+      "code_statut_personnel:99",
+      "code_travail:53"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q056",
+     "language": "fr",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:139",
+      "constitution_2022:121",
+      "code_travail:2",
+      "constitution_2022:41",
+      "constitution_2022:141"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.5,
+     "MRR": 0.25
+    },
+    {
+     "id": "q057",
+     "language": "derja",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:75",
+      "constitution_2014:148",
+      "constitution_2022:90",
+      "constitution_2022:141",
+      "constitution_2014:74"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.5,
+     "MRR": 0.2
+    },
+    {
+     "id": "q058",
+     "language": "derja",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:141",
+      "constitution_2014:145",
+      "constitution_2022:142",
+      "constitution_2014:146",
+      "constitution_2014:148"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q059",
+     "language": "ar",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:141",
+      "constitution_2014:145",
+      "constitution_2022:142",
+      "constitution_2014:146",
+      "constitution_2014:65"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q060",
+     "language": "fr",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:141",
+      "constitution_2014:84",
+      "constitution_2022:102",
+      "constitution_2014:75",
+      "constitution_2022:63"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.5,
+     "MRR": 0.25
+    }
+   ]
+  },
+  "bm25": {
+   "overall": {
+    "Recall@1": 0.217,
+    "Recall@5": 0.331,
+    "MRR": 0.265,
+    "n": 60
+   },
+   "by_language": {
+    "ar": {
+     "Recall@1": 0.125,
+     "Recall@5": 0.125,
+     "MRR": 0.125,
+     "n": 8
+    },
+    "derja": {
+     "Recall@1": 0.129,
+     "Recall@5": 0.242,
+     "MRR": 0.178,
+     "n": 31
+    },
+    "fr": {
+     "Recall@1": 0.381,
+     "Recall@5": 0.54,
+     "MRR": 0.446,
+     "n": 21
+    }
+   },
+   "by_type": {
+    "cross_lingual": {
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0,
+     "n": 1
+    },
+    "multi_article": {
+     "Recall@1": 0.667,
+     "Recall@5": 0.278,
+     "MRR": 0.667,
+     "n": 3
+    },
+    "simple": {
+     "Recall@1": 0.196,
+     "Recall@5": 0.333,
+     "MRR": 0.244,
+     "n": 51
+    },
+    "version_change": {
+     "Recall@1": 0.2,
+     "Recall@5": 0.4,
+     "MRR": 0.29,
+     "n": 5
+    }
+   },
+   "by_law": {
+    "code_statut_personnel": {
+     "Recall@1": 0.312,
+     "Recall@5": 0.281,
+     "MRR": 0.312,
+     "n": 16
+    },
+    "code_travail": {
+     "Recall@1": 0.067,
+     "Recall@5": 0.222,
+     "MRR": 0.124,
+     "n": 15
+    },
+    "constitution_2014": {
+     "Recall@1": 0.091,
+     "Recall@5": 0.273,
+     "MRR": 0.162,
+     "n": 11
+    },
+    "constitution_2022": {
+     "Recall@1": 0.5,
+     "Recall@5": 0.75,
+     "MRR": 0.625,
+     "n": 8
+    },
+    "loi_2004_63": {
+     "Recall@1": 0.2,
+     "Recall@5": 0.3,
+     "MRR": 0.225,
+     "n": 10
+    }
+   },
+   "rows": [
+    {
+     "id": "c14_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:6",
+      "code_statut_personnel:79",
+      "constitution_2022:40",
+      "code_statut_personnel:174",
+      "constitution_2022:55"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "c14_02",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:55",
+      "constitution_2014:149",
+      "constitution_2014:46",
+      "constitution_2014:148",
+      "constitution_2014:49"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "c14_03",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:127",
+      "code_travail:42",
+      "constitution_2014:35",
+      "constitution_2022:40",
+      "constitution_2014:144"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "c14_04",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:109",
+      "constitution_2022:91",
+      "code_travail:192",
+      "constitution_2022:140",
+      "constitution_2022:136"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "c22_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:1",
+      "constitution_2022:3",
+      "constitution_2022:40",
+      "constitution_2014:13",
+      "constitution_2022:135"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "csp_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "constitution_2022:8",
+      "constitution_2022:99",
+      "constitution_2014:16",
+      "constitution_2022:5",
+      "constitution_2014:73"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_02",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "constitution_2022:58",
+      "code_travail:193",
+      "constitution_2014:53",
+      "constitution_2022:89",
+      "code_travail:297"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_03",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:119",
+      "code_travail:26",
+      "constitution_2022:121",
+      "code_statut_personnel:104",
+      "code_statut_personnel:46"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_04",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_travail:350",
+      "code_travail:21",
+      "loi_2004_63:105"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_05",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:52",
+      "code_travail:350",
+      "code_statut_personnel:196",
+      "code_travail:431",
+      "code_statut_personnel:28"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "dp_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:1",
+      "loi_2004_63:31",
+      "loi_2004_63:6",
+      "loi_2004_63:90",
+      "loi_2004_63:65"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "dp_02",
+     "language": "fr",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:28",
+      "loi_2004_63:90",
+      "loi_2004_63:91",
+      "loi_2004_63:27",
+      "code_travail:5"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.25
+    },
+    {
+     "id": "ct_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:122",
+      "code_travail:141",
+      "code_travail:97",
+      "constitution_2022:72",
+      "code_travail:64"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "ct_02",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "constitution_2022:8",
+      "constitution_2014:4",
+      "loi_2004_63:94",
+      "code_travail:283",
+      "code_statut_personnel:48"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "ct_03",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:410",
+      "code_travail:370",
+      "code_travail:112",
+      "code_travail:6",
+      "code_travail:18"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.2
+    },
+    {
+     "id": "q016",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "constitution_2014:78",
+      "code_travail:356",
+      "code_travail:122",
+      "code_travail:94",
+      "constitution_2014:88"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q017",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:193",
+      "code_travail:128",
+      "code_travail:297",
+      "code_statut_personnel:28",
+      "code_travail:18"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q018",
+     "language": "ar",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "constitution_2014:22",
+      "constitution_2022:24",
+      "code_travail:114",
+      "code_travail:123",
+      "code_travail:22"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q019",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:297",
+      "code_travail:144",
+      "code_travail:193",
+      "code_statut_personnel:102",
+      "code_statut_personnel:150"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q020",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:112",
+      "code_travail:122",
+      "code_travail:124",
+      "code_travail:118",
+      "code_travail:125"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q021",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:97",
+      "code_travail:123",
+      "code_travail:100",
+      "code_statut_personnel:65",
+      "loi_2004_63:17"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q022",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "constitution_2014:19",
+      "code_travail:346",
+      "loi_2004_63:72",
+      "constitution_2014:49",
+      "code_travail:319"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q023",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:101",
+      "code_travail:125",
+      "code_travail:95",
+      "code_travail:105",
+      "code_travail:104"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.3333333333333333
+    },
+    {
+     "id": "q024",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "constitution_2022:41",
+      "constitution_2014:36",
+      "code_travail:376",
+      "code_travail:308",
+      "code_travail:297"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.3333333333333333
+    },
+    {
+     "id": "q025",
+     "language": "ar",
+     "type": "cross_lingual",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:23 bis",
+      "code_statut_personnel:66",
+      "code_travail:166",
+      "code_travail:155",
+      "code_travail:131"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q026",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:17",
+      "code_statut_personnel:16",
+      "code_travail:398",
+      "code_statut_personnel:71",
+      "code_travail:132"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q027",
+     "language": "fr",
+     "type": "multi_article",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:112",
+      "code_travail:122",
+      "code_travail:118",
+      "code_travail:128",
+      "code_travail:371"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 0.3333333333333333,
+     "MRR": 1.0
+    },
+    {
+     "id": "q028",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:22",
+      "code_travail:293",
+      "code_statut_personnel:16",
+      "code_travail:296",
+      "code_statut_personnel:4"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q029",
+     "language": "ar",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_travail:230",
+      "code_travail:350",
+      "code_travail:85",
+      "code_travail:133",
+      "code_statut_personnel:4"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q030",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:33",
+      "code_statut_personnel:11",
+      "code_statut_personnel:22",
+      "code_statut_personnel:3",
+      "code_statut_personnel:13"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q031",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:52",
+      "code_statut_personnel:79",
+      "code_statut_personnel:27",
+      "code_statut_personnel:26",
+      "code_statut_personnel:50"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q032",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:50",
+      "code_statut_personnel:51",
+      "code_statut_personnel:53 bis",
+      "code_statut_personnel:45",
+      "code_statut_personnel:49"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q033",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:131",
+      "code_statut_personnel:147",
+      "code_statut_personnel:126",
+      "code_statut_personnel:121",
+      "code_statut_personnel:138"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q034",
+     "language": "ar",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:94",
+      "code_statut_personnel:128",
+      "code_statut_personnel:2",
+      "code_statut_personnel:76",
+      "code_statut_personnel:87"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q035",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:153",
+      "code_statut_personnel:49",
+      "code_statut_personnel:157",
+      "code_travail:58",
+      "code_statut_personnel:46"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q036",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:8",
+      "code_statut_personnel:156",
+      "code_statut_personnel:162",
+      "code_statut_personnel:158",
+      "code_statut_personnel:159"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q037",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:56",
+      "code_statut_personnel:58",
+      "code_statut_personnel:67",
+      "code_statut_personnel:60",
+      "code_statut_personnel:154"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q038",
+     "language": "fr",
+     "type": "multi_article",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:31",
+      "code_statut_personnel:33",
+      "code_statut_personnel:32",
+      "code_statut_personnel:53 bis",
+      "code_statut_personnel:38"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 0.5,
+     "MRR": 1.0
+    },
+    {
+     "id": "q039",
+     "language": "fr",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "code_travail:5",
+      "loi_2004_63:51",
+      "loi_2004_63:17",
+      "code_statut_personnel:80",
+      "loi_2004_63:23"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q040",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "constitution_2022:38",
+      "constitution_2014:30",
+      "constitution_2022:36",
+      "code_travail:103",
+      "code_statut_personnel:26"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q041",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "constitution_2022:8",
+      "code_travail:15",
+      "constitution_2014:4",
+      "loi_2004_63:4",
+      "code_travail:314"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q042",
+     "language": "ar",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:42",
+      "loi_2004_63:23",
+      "loi_2004_63:31",
+      "loi_2004_63:49",
+      "loi_2004_63:51"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q043",
+     "language": "fr",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:14",
+      "loi_2004_63:65",
+      "loi_2004_63:91",
+      "loi_2004_63:63",
+      "code_statut_personnel:179"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q044",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "code_travail:15",
+      "code_travail:104",
+      "code_travail:314",
+      "loi_2004_63:51",
+      "loi_2004_63:67"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q045",
+     "language": "fr",
+     "type": "multi_article",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:79",
+      "loi_2004_63:88",
+      "constitution_2022:30",
+      "constitution_2014:24",
+      "loi_2004_63:17"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q046",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "code_travail:297",
+      "code_travail:193",
+      "code_travail:245",
+      "code_travail:294",
+      "code_travail:165"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q047",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:89",
+      "constitution_2014:74",
+      "code_travail:58",
+      "code_statut_personnel:46",
+      "constitution_2022:142"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q048",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:41",
+      "constitution_2014:36",
+      "constitution_2022:67",
+      "constitution_2022:117",
+      "constitution_2022:121"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q049",
+     "language": "ar",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:44",
+      "constitution_2014:39",
+      "code_travail:230",
+      "code_travail:281",
+      "constitution_2014:38"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q050",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2014:44",
+      "constitution_2022:48",
+      "constitution_2014:17",
+      "constitution_2022:38",
+      "constitution_2014:32"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q051",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "code_travail:58",
+      "code_statut_personnel:49",
+      "constitution_2014:34",
+      "code_travail:57",
+      "constitution_2022:39"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q052",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2014:25",
+      "constitution_2022:31",
+      "constitution_2014:74",
+      "constitution_2022:2",
+      "code_travail:434"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q053",
+     "language": "ar",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "code_travail:137",
+      "constitution_2014:7",
+      "constitution_2022:12",
+      "code_travail:343",
+      "constitution_2022:6"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q054",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:44",
+      "constitution_2022:43",
+      "constitution_2014:38",
+      "loi_2004_63:65",
+      "constitution_2022:49"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.3333333333333333
+    },
+    {
+     "id": "q055",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "code_statut_personnel:48",
+      "constitution_2014:149",
+      "constitution_2022:13",
+      "constitution_2014:148",
+      "constitution_2022:136"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q056",
+     "language": "fr",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:41",
+      "constitution_2014:36",
+      "constitution_2014:114",
+      "constitution_2022:121",
+      "constitution_2014:115"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q057",
+     "language": "derja",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:136",
+      "constitution_2014:149",
+      "constitution_2014:49",
+      "constitution_2014:148",
+      "constitution_2014:74"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.5,
+     "MRR": 0.2
+    },
+    {
+     "id": "q058",
+     "language": "derja",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:36",
+      "constitution_2014:149",
+      "constitution_2014:46",
+      "constitution_2022:53",
+      "constitution_2022:136"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q059",
+     "language": "ar",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:49",
+      "constitution_2014:149",
+      "constitution_2022:136",
+      "constitution_2014:148",
+      "constitution_2014:145"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q060",
+     "language": "fr",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:142",
+      "constitution_2022:75",
+      "constitution_2014:86",
+      "constitution_2014:75",
+      "code_statut_personnel:93"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.5,
+     "MRR": 0.25
+    }
+   ]
+  },
+  "hybrid": {
+   "overall": {
+    "Recall@1": 0.3,
+    "Recall@5": 0.461,
+    "MRR": 0.376,
+    "n": 60
+   },
+   "by_language": {
+    "ar": {
+     "Recall@1": 0.125,
+     "Recall@5": 0.25,
+     "MRR": 0.188,
+     "n": 8
+    },
+    "derja": {
+     "Recall@1": 0.194,
+     "Recall@5": 0.339,
+     "MRR": 0.261,
+     "n": 31
+    },
+    "fr": {
+     "Recall@1": 0.524,
+     "Recall@5": 0.722,
+     "MRR": 0.617,
+     "n": 21
+    }
+   },
+   "by_type": {
+    "cross_lingual": {
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0,
+     "n": 1
+    },
+    "multi_article": {
+     "Recall@1": 0.667,
+     "Recall@5": 0.556,
+     "MRR": 0.667,
+     "n": 3
+    },
+    "simple": {
+     "Recall@1": 0.275,
+     "Recall@5": 0.461,
+     "MRR": 0.354,
+     "n": 51
+    },
+    "version_change": {
+     "Recall@1": 0.4,
+     "Recall@5": 0.5,
+     "MRR": 0.5,
+     "n": 5
+    }
+   },
+   "by_law": {
+    "code_statut_personnel": {
+     "Recall@1": 0.312,
+     "Recall@5": 0.375,
+     "MRR": 0.344,
+     "n": 16
+    },
+    "code_travail": {
+     "Recall@1": 0.2,
+     "Recall@5": 0.344,
+     "MRR": 0.263,
+     "n": 15
+    },
+    "constitution_2014": {
+     "Recall@1": 0.273,
+     "Recall@5": 0.409,
+     "MRR": 0.348,
+     "n": 11
+    },
+    "constitution_2022": {
+     "Recall@1": 0.375,
+     "Recall@5": 0.75,
+     "MRR": 0.562,
+     "n": 8
+    },
+    "loi_2004_63": {
+     "Recall@1": 0.4,
+     "Recall@5": 0.6,
+     "MRR": 0.475,
+     "n": 10
+    }
+   },
+   "rows": [
+    {
+     "id": "c14_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:135",
+      "constitution_2022:6",
+      "constitution_2014:147",
+      "constitution_2022:40",
+      "constitution_2022:1"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "c14_02",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:46",
+      "constitution_2014:148",
+      "constitution_2014:21",
+      "constitution_2022:51",
+      "constitution_2022:141"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.3333333333333333
+    },
+    {
+     "id": "c14_03",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:55",
+      "constitution_2014:35",
+      "constitution_2022:40",
+      "constitution_2014:49",
+      "constitution_2022:49"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "c14_04",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:146",
+      "constitution_2014:145",
+      "constitution_2022:141",
+      "constitution_2022:9",
+      "constitution_2014:109"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "c22_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:1",
+      "constitution_2022:3",
+      "constitution_2014:13",
+      "constitution_2022:142",
+      "constitution_2022:5"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "csp_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "constitution_2022:8",
+      "constitution_2014:4",
+      "constitution_2022:1",
+      "constitution_2022:99",
+      "constitution_2022:93"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_02",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_travail:111",
+      "code_travail:74",
+      "code_statut_personnel:108",
+      "code_travail:65",
+      "code_travail:56"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_03",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:104",
+      "code_statut_personnel:93",
+      "code_travail:347",
+      "code_statut_personnel:11",
+      "code_statut_personnel:119"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_04",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_travail:350",
+      "code_statut_personnel:53",
+      "code_statut_personnel:99",
+      "code_statut_personnel:18",
+      "code_travail:21"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "csp_05",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:36",
+      "code_travail:350",
+      "code_statut_personnel:205",
+      "code_statut_personnel:52",
+      "code_statut_personnel:29"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "dp_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:1",
+      "loi_2004_63:31",
+      "loi_2004_63:35",
+      "loi_2004_63:63",
+      "loi_2004_63:51"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "dp_02",
+     "language": "fr",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:27",
+      "loi_2004_63:28",
+      "loi_2004_63:30",
+      "loi_2004_63:29",
+      "loi_2004_63:12"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "ct_01",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:141",
+      "code_travail:122",
+      "code_travail:110",
+      "constitution_2022:72",
+      "code_travail:371"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "ct_02",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_statut_personnel:30",
+      "constitution_2022:8",
+      "code_statut_personnel:88",
+      "constitution_2022:107",
+      "constitution_2014:4"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "ct_03",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:370",
+      "code_travail:18",
+      "code_statut_personnel:35",
+      "code_travail:410",
+      "code_travail:371"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q016",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:122",
+      "code_travail:356",
+      "code_travail:358",
+      "code_travail:440",
+      "code_travail:14"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.5,
+     "MRR": 0.2
+    },
+    {
+     "id": "q017",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:398",
+      "code_travail:132",
+      "code_statut_personnel:71",
+      "code_travail:128",
+      "code_statut_personnel:151"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q018",
+     "language": "ar",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:114",
+      "code_travail:123",
+      "code_travail:88",
+      "code_travail:113",
+      "code_travail:22"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q019",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_statut_personnel:193",
+      "code_travail:297",
+      "code_travail:84",
+      "constitution_2022:107",
+      "code_travail:144"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q020",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:112",
+      "code_travail:124",
+      "code_travail:122",
+      "code_travail:64",
+      "code_travail:118"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.25
+    },
+    {
+     "id": "q021",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_statut_personnel:65",
+      "code_travail:371",
+      "code_travail:104",
+      "code_travail:8",
+      "code_statut_personnel:193"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q022",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:346",
+      "code_travail:4",
+      "code_travail:159",
+      "code_statut_personnel:157",
+      "constitution_2014:19"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q023",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:95",
+      "code_travail:101",
+      "code_travail:104",
+      "code_travail:97",
+      "code_travail:125"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q024",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:376",
+      "constitution_2022:41",
+      "constitution_2014:36",
+      "code_statut_personnel:39",
+      "code_statut_personnel:20"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q025",
+     "language": "ar",
+     "type": "cross_lingual",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:23 bis",
+      "code_travail:166",
+      "code_travail:22",
+      "code_travail:155",
+      "code_travail:13"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q026",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:17",
+      "code_travail:398",
+      "code_statut_personnel:22",
+      "code_travail:14",
+      "code_travail:353"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q027",
+     "language": "fr",
+     "type": "multi_article",
+     "law": "code_travail",
+     "top5": [
+      "code_travail:112",
+      "code_travail:122",
+      "code_travail:118",
+      "code_travail:115",
+      "code_travail:371"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 0.6666666666666666,
+     "MRR": 1.0
+    },
+    {
+     "id": "q028",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:4",
+      "code_statut_personnel:22",
+      "code_statut_personnel:14",
+      "code_statut_personnel:21",
+      "code_statut_personnel:8"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q029",
+     "language": "ar",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:4",
+      "code_statut_personnel:30",
+      "code_statut_personnel:32",
+      "code_travail:230",
+      "code_statut_personnel:21"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q030",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:33",
+      "code_statut_personnel:13",
+      "code_statut_personnel:11",
+      "code_travail:128",
+      "code_statut_personnel:135"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q031",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:52",
+      "code_statut_personnel:50",
+      "code_statut_personnel:79",
+      "code_statut_personnel:45",
+      "code_statut_personnel:53"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q032",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:50",
+      "code_statut_personnel:51",
+      "code_statut_personnel:49",
+      "code_statut_personnel:53 bis",
+      "code_statut_personnel:23"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q033",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:138",
+      "code_statut_personnel:131",
+      "code_statut_personnel:126",
+      "code_statut_personnel:111",
+      "code_statut_personnel:110"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q034",
+     "language": "ar",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:94",
+      "code_statut_personnel:58",
+      "code_statut_personnel:122",
+      "code_statut_personnel:187",
+      "code_statut_personnel:95"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q035",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:157",
+      "code_statut_personnel:153",
+      "code_statut_personnel:46",
+      "code_travail:58",
+      "code_travail:55"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q036",
+     "language": "derja",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:8",
+      "code_statut_personnel:157",
+      "code_statut_personnel:159",
+      "code_statut_personnel:61",
+      "code_statut_personnel:156"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q037",
+     "language": "fr",
+     "type": "simple",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:56",
+      "code_statut_personnel:58",
+      "code_statut_personnel:53 bis",
+      "code_statut_personnel:60",
+      "code_statut_personnel:31"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q038",
+     "language": "fr",
+     "type": "multi_article",
+     "law": "code_statut_personnel",
+     "top5": [
+      "code_statut_personnel:31",
+      "code_statut_personnel:53 bis",
+      "code_statut_personnel:32",
+      "code_statut_personnel:30",
+      "code_statut_personnel:40"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q039",
+     "language": "fr",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:49",
+      "loi_2004_63:28",
+      "loi_2004_63:30",
+      "loi_2004_63:40",
+      "loi_2004_63:60"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q040",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "constitution_2022:38",
+      "loi_2004_63:52",
+      "constitution_2014:32",
+      "loi_2004_63:69",
+      "loi_2004_63:72"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.25
+    },
+    {
+     "id": "q041",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:38",
+      "code_travail:315",
+      "constitution_2022:8",
+      "loi_2004_63:76",
+      "constitution_2014:79"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q042",
+     "language": "ar",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:23",
+      "loi_2004_63:31",
+      "loi_2004_63:51",
+      "loi_2004_63:67",
+      "loi_2004_63:63"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q043",
+     "language": "fr",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:14",
+      "loi_2004_63:65",
+      "loi_2004_63:63",
+      "loi_2004_63:62",
+      "loi_2004_63:53"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q044",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:31",
+      "loi_2004_63:37",
+      "loi_2004_63:8",
+      "loi_2004_63:19",
+      "code_travail:96"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q045",
+     "language": "fr",
+     "type": "multi_article",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:90",
+      "loi_2004_63:51",
+      "loi_2004_63:52",
+      "loi_2004_63:27",
+      "loi_2004_63:9"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q046",
+     "language": "derja",
+     "type": "simple",
+     "law": "loi_2004_63",
+     "top5": [
+      "loi_2004_63:72",
+      "code_travail:297",
+      "code_statut_personnel:79",
+      "code_travail:193",
+      "loi_2004_63:19"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q047",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2014:74",
+      "constitution_2022:89",
+      "constitution_2022:142",
+      "constitution_2022:141",
+      "code_travail:58"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q048",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:41",
+      "constitution_2022:117",
+      "constitution_2014:36",
+      "constitution_2022:121",
+      "constitution_2022:131"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q049",
+     "language": "ar",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:44",
+      "constitution_2014:39",
+      "code_travail:56",
+      "code_travail:4",
+      "code_travail:53"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q050",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2014:44",
+      "constitution_2022:48",
+      "constitution_2014:45",
+      "constitution_2014:40",
+      "constitution_2022:46"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q051",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "code_travail:58",
+      "code_statut_personnel:153",
+      "code_statut_personnel:178",
+      "constitution_2022:44",
+      "constitution_2014:53"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q052",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2014:25",
+      "constitution_2022:31",
+      "constitution_2022:2",
+      "constitution_2014:74",
+      "constitution_2022:9"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 1.0,
+     "MRR": 0.5
+    },
+    {
+     "id": "q053",
+     "language": "ar",
+     "type": "simple",
+     "law": "constitution_2022",
+     "top5": [
+      "constitution_2022:109",
+      "constitution_2014:93",
+      "constitution_2014:86",
+      "constitution_2022:88",
+      "code_travail:137"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q054",
+     "language": "fr",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:38",
+      "constitution_2022:43",
+      "constitution_2022:55",
+      "constitution_2022:49",
+      "constitution_2014:42"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q055",
+     "language": "derja",
+     "type": "simple",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:148",
+      "code_travail:67",
+      "constitution_2022:142",
+      "code_travail:346",
+      "code_statut_personnel:48"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q056",
+     "language": "fr",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:41",
+      "constitution_2022:121",
+      "constitution_2014:114",
+      "constitution_2014:36",
+      "code_travail:384"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    },
+    {
+     "id": "q057",
+     "language": "derja",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:148",
+      "constitution_2014:74",
+      "constitution_2014:144",
+      "constitution_2022:141",
+      "constitution_2022:90"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.5,
+     "MRR": 0.5
+    },
+    {
+     "id": "q058",
+     "language": "derja",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2022:141",
+      "constitution_2022:142",
+      "constitution_2022:53",
+      "constitution_2014:148",
+      "constitution_2014:46"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q059",
+     "language": "ar",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:145",
+      "constitution_2014:148",
+      "constitution_2014:146",
+      "constitution_2022:141",
+      "constitution_2014:149"
+     ],
+     "Recall@1": 0.0,
+     "Recall@5": 0.0,
+     "MRR": 0.0
+    },
+    {
+     "id": "q060",
+     "language": "fr",
+     "type": "version_change",
+     "law": "constitution_2014",
+     "top5": [
+      "constitution_2014:75",
+      "constitution_2022:142",
+      "constitution_2022:90",
+      "constitution_2014:86",
+      "constitution_2022:127"
+     ],
+     "Recall@1": 1.0,
+     "Recall@5": 1.0,
+     "MRR": 1.0
+    }
+   ]
+  }
+ }
+}

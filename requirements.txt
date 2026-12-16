@@ -1,0 +1,13 @@
+pymupdf
+chromadb
+rank_bm25
+sentence-transformers
+mcp[cli]>=1.10,<2
+python-dotenv
+google-genai
+requests
+numpy
+pytest
+streamlit
+fastapi
+uvicorn

@@ -1,0 +1,104 @@
+[
+  {
+    "law_id": "constitution_2014",
+    "title_ar": "دستور الجمهورية التونسية 2014",
+    "title_fr": "Constitution de la République tunisienne (2014)",
+    "short_derja": "دستور 2014",
+    "year": 2014,
+    "in_force": false,
+    "note": "Replaced by the 2022 constitution; kept for comparison questions.",
+    "version_date": {
+      "ar": "2014-01-27",
+      "fr": "2014-01-27"
+    },
+    "source_url": {
+      "ar": "https://legislation-securite.tn/wp-content/uploads/sites/5/2023/11/دستور-الجمهورية-التونسية.pdf",
+      "fr": "https://legislation-securite.tn/wp-content/uploads/sites/5/2023/11/Constitution-du-27-Janvier-2014.pdf"
+    },
+    "source_note": {
+      "ar": "legislation-securite.tn copy; a few article numbers are missing from the text layer and are inferred (previous + 1).",
+      "fr": "legislation-securite.tn (French translation)."
+    }
+  },
+  {
+    "law_id": "constitution_2022",
+    "title_ar": "دستور الجمهورية التونسية 2022",
+    "title_fr": "Constitution de la République tunisienne (2022)",
+    "short_derja": "دستور 2022",
+    "year": 2022,
+    "in_force": true,
+    "version_date": {
+      "ar": "2022-08-18",
+      "fr": "2022-08-18"
+    },
+    "source_url": {
+      "ar": "https://legislation-securite.tn/wp-content/uploads/sites/5/2022/08/دستور-الجمهورية-التونسية-الصادر-في-25-جويلية-2022.pdf",
+      "fr": "https://biblioteka.sejm.gov.pl/wp-content/uploads/2023/02/Tunezja_francuski_pdf_2022.pdf"
+    },
+    "source_note": {
+      "ar": "Text published in the JORT of 18 August 2022.",
+      "fr": "JORT special issue of 18 August 2022, 'traduction française pour information'."
+    }
+  },
+  {
+    "law_id": "code_travail",
+    "title_ar": "مجلة الشغل",
+    "title_fr": "Code du travail",
+    "short_derja": "مجلة الشغل",
+    "year": 1966,
+    "in_force": true,
+    "note": "Check which consolidated version (and amendments, e.g. 2025 subcontracting reform) the PDF contains.",
+    "version_date": {
+      "ar": "2004",
+      "fr": "2010"
+    },
+    "source_url": {
+      "ar": "https://wrcati.cawtar.org/assets/documents/pdf/CT.pdf",
+      "fr": "https://a-mla.org/sites/default/files/amla-import/Microsoft%20Word%20-%20Ctrav.doc_0.pdf"
+    },
+    "source_note": {
+      "ar": "Imprimerie officielle edition 2004 (CAWTAR copy). Does not include later amendments (e.g. 2025 law on employment contracts / subcontracting).",
+      "fr": "Imprimerie officielle edition 2010 (a-mla.org copy): newer than the Arabic 2004 edition, amended articles may differ."
+    }
+  },
+  {
+    "law_id": "code_statut_personnel",
+    "title_ar": "مجلة الأحوال الشخصية",
+    "title_fr": "Code du statut personnel",
+    "short_derja": "مجلة الأحوال الشخصية",
+    "year": 1956,
+    "in_force": true,
+    "version_date": {
+      "ar": "",
+      "fr": ""
+    },
+    "source_url": {
+      "ar": "https://wrcati.cawtar.org/assets/documents/pdf/CodeStatutPersonnelCSP.pdf",
+      "fr": "https://www.jurisitetunisie.com/tunisie/codes/csp/Menu-2.html"
+    },
+    "source_note": {
+      "ar": "CAWTAR copy, OLD consolidation: art. 5 (marriage age 20/17) and art. 153 (majority 20) predate the 2007 and 2010 reforms (18).",
+      "fr": "jurisitetunisie.com HTML, struck-out text removed. Some articles still show pre-2007 wording (art. 5)."
+    }
+  },
+  {
+    "law_id": "loi_2004_63",
+    "title_ar": "القانون الأساسي عدد 63 لسنة 2004 المتعلق بحماية المعطيات الشخصية",
+    "title_fr": "Loi organique n° 2004-63 portant sur la protection des données à caractère personnel",
+    "short_derja": "قانون حماية المعطيات الشخصية",
+    "year": 2004,
+    "in_force": true,
+    "version_date": {
+      "ar": "2004-07-27",
+      "fr": "2004-07-27"
+    },
+    "source_url": {
+      "ar": "https://www.mjs.tn/images/pdf/archive/1.pdf",
+      "fr": "https://legislation-securite.tn/wp-content/uploads/sites/5/2023/11/Loi-n°-2004-63-du-27-Juillet-2004-Fr.pdf"
+    },
+    "source_note": {
+      "ar": "INPDP 'Recueil de la protection des données personnelles' (Aug. 2019), Arabic column.",
+      "fr": "legislation-securite.tn."
+    }
+  }
+]

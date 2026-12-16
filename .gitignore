@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+data/raw/**/*.pdf
+data/raw/**/*.txt
+data/chroma_db/*
+data/chroma_ft/
+data/bm25/*
+data/processed/*
+!data/**/.gitkeep
+models/
+kaggle.json
+models/kaggle_output_v2/
+finetune/kaggle_dataset_v2/
+frontend/node_modules/
