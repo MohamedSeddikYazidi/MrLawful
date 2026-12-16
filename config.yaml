@@ -59,6 +59,7 @@ finetune:
   seed: 42
   epochs: 3
   batch_size: 64
+  max_seq_length: 256     # tokens; e5's default 512 runs out of memory on a 16 GB T4 at batch 64
   learning_rate: 2.0e-5
   warmup_ratio: 0.1
   hard_negatives: true    # add one BM25 hard negative per pair

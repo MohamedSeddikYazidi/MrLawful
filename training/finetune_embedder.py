@@ -68,6 +68,7 @@ def main() -> None:
     val_eval, test_eval = ir_evaluator(pairs["val"], chunks, "val"), ir_evaluator(pairs["test"], chunks, "test")
 
     model = SentenceTransformer(config.load()["embedding"]["base_model"])
+    model.max_seq_length = cfg["max_seq_length"]
     before = {"val": val_eval(model), "test": test_eval(model)}
     args = SentenceTransformerTrainingArguments(
         output_dir="checkpoints", num_train_epochs=cfg["epochs"],
