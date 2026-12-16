@@ -1,0 +1,65 @@
+# MrLawful - every setting lives here. Secrets (API keys) live in .env, never here.
+
+paths:
+  articles: data/corpus/articles.jsonl        # 1 line = 1 law article in 1 language (AR or FR)
+  laws: data/corpus/laws.json                 # titles, sources, licenses of the 5 legal texts
+  index_dir: data/index                       # built by src/ingest.py (gitignored)
+  questions: data/eval/questions.json         # hand-checked questions (source of the gold set)
+  gold: data/eval/gold.json                   # test-split questions + reference answers
+  splits: data/splits.json                    # article_id -> train | val | test
+  synthetic_questions: data/finetune/synthetic_questions.jsonl   # LLM questions per article (cache)
+  pairs_dir: data/finetune/pairs              # train/val/test (question, passage) pairs
+  llm_cache: data/llm_cache.json              # every LLM answer, keyed by hash(model + prompt)
+  results: results
+
+chunking:
+  chunk_words: 200        # most articles are short (median 46 words): they stay one chunk
+  overlap_words: 40       # long articles are cut in windows that share 40 words
+
+embedding:
+  base_model: intfloat/multilingual-e5-small          # documents are French + Arabic -> multilingual
+  finetuned_model: Achrefbouka/mrlawful-e5-small-legal  # our fine-tuned model on the HF Hub
+  use_finetuned: true     # which embedder `src.ask` uses (falls back to base if its index is missing)
+
+reranker:
+  model: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1   # multilingual (incl. French and Arabic)
+
+retrieval:
+  k_bm25: 30              # candidates from keyword search
+  k_dense: 30             # candidates from embedding search
+  rrf_k: 60               # Reciprocal Rank Fusion constant (standard value)
+  rerank_candidates: 20   # fused candidates given to the cross-encoder
+  top_k: 5                # articles given to the LLM
+
+techniques:               # switch each advanced-RAG technique on/off
+  query_rewrite: true
+  hybrid: true            # false = dense retrieval only
+  rerank: true
+  grade_documents: true
+  check_grounding: true
+
+graph:
+  max_rewrites: 2         # extra rewrite loops when the documents are not relevant
+  relevance_threshold: 0.0  # min cross-encoder score of the best document (calibrated, see docs/EVALUATION.md)
+
+llm:
+  provider: gemini        # gemini | groq | openrouter | huggingface
+  models:                 # free-tier model per provider
+    gemini: gemini-3.5-flash-lite
+    groq: llama-3.3-70b-versatile
+    openrouter: meta-llama/llama-3.3-70b-instruct:free
+    huggingface: meta-llama/Llama-3.3-70B-Instruct
+  temperature: 0
+  requests_per_minute: 10   # stay under the free-tier limit
+  max_retries: 6
+
+finetune:
+  val_fraction: 0.10      # of articles (documents), not of pairs -> no leakage
+  test_fraction: 0.15     # all gold-question articles are forced into test
+  seed: 42
+  epochs: 3
+  batch_size: 64
+  learning_rate: 2.0e-5
+  warmup_ratio: 0.1
+  hard_negatives: true    # add one BM25 hard negative per pair
+  output_dir: models/mrlawful-e5-small-legal
