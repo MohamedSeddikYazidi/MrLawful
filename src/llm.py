@@ -83,6 +83,9 @@ def _call_api(prompt: str, provider: str, model: str) -> str:
             log.warning("LLM network error %s, retrying", type(exc).__name__)
             time.sleep(2 ** attempt * 2)
             continue
+        if r.status_code == 429 and re.search(r"per ?day|free_tier_requests|daily", r.text, re.I):
+            # A daily quota does not come back in minutes: stop now instead of wasting retries.
+            raise RuntimeError(f"{provider}: daily free-tier quota exhausted, try again tomorrow")
         if r.status_code == 429 or r.status_code >= 500:
             wait = min(2 ** attempt * 5, 120)
             log.warning("LLM HTTP %s, retry %d in %ss", r.status_code, attempt + 1, wait)
