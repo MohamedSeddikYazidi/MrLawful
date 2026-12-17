@@ -26,3 +26,4 @@ data/finetune/pairs/
 kaggle_run.log
 gen_*.log
 hf_upload.log
+app_test.log

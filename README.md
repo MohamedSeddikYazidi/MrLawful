@@ -66,6 +66,23 @@ through the graph. Add `--verbose` to log every node's output. All settings, inc
 on/off switch of each technique and the LLM provider (`gemini`, `groq`, `openrouter`,
 `huggingface`), are in [config.yaml](config.yaml).
 
+## Web app (for everyone)
+
+Double-click **`start_mrlawful.bat`** (Windows), or run `python -m app.server`, then open
+http://localhost:7860. The page is in French with an English switch:
+
+- **Poser une question / Ask**: type a question in French, Arabic, Derja or Arabizi. The answer shows
+  clickable cited articles (official Arabic text + French translation, with source links) and, in plain
+  words, the steps MrLawful took (the LangGraph path). The example questions are already cached, so a
+  demo works without using any API quota.
+- **Comment ça marche / How it works**: the pipeline explained for non-technical readers.
+- **Résultats / Results**: the evaluation in plain words, with all the numbers for technical readers.
+- **À propos / About**: the laws covered, the team, links and the PDF report.
+
+It needs the indexes in `data/index/` (from the Kaggle run or `python -m src.ingest`) and a free LLM key in
+`.env` for new questions. Handy demo links: `http://localhost:7860/?q=your+question` asks on load,
+`/#results` opens a tab, `?lang=en` switches the language.
+
 ## Why each component exists
 
 - **Chunking with overlap**: most articles are short and stay whole; long ones are cut in 200-word

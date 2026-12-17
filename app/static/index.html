@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MrLawful</title>
+<style>
+  :root {
+    --ink: #1d2733; --muted: #5d6b7a; --line: #dde3ea; --bg: #f6f8fa; --card: #ffffff;
+    --accent: #1f5fae; --accent-soft: #e8f0fb; --ok: #1e7a4c; --ok-soft: #e6f4ec; --warn: #9a5b00; --warn-soft: #fdf3e2;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif; color: var(--ink); background: var(--bg); }
+  header { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+  .bar { max-width: 960px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .logo { font-weight: 700; font-size: 20px; color: var(--accent); letter-spacing: -0.3px; }
+  .logo small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); letter-spacing: 0; }
+  nav { display: flex; gap: 4px; flex: 1; flex-wrap: wrap; }
+  nav button, .lang button { border: 0; background: none; font: inherit; font-size: 15px; padding: 8px 12px; border-radius: 8px; cursor: pointer; color: var(--muted); }
+  nav button[aria-selected="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  nav button:hover { color: var(--ink); }
+  .lang { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  .lang button { border-radius: 0; padding: 6px 10px; font-size: 13px; }
+  .lang button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 20px 60px; }
+  section[hidden] { display: none; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 4px 0 6px; }
+  h2 { font-size: 20px; margin: 28px 0 10px; }
+  h3 { font-size: 16px; margin: 0 0 6px; }
+  p { margin: 0 0 12px; }
+  .lead { color: var(--muted); font-size: 17px; margin-bottom: 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin-bottom: 16px; }
+  textarea { width: 100%; min-height: 90px; font: inherit; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; resize: vertical; }
+  textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+  .primary { background: var(--accent); color: #fff; border: 0; font: inherit; font-weight: 600; padding: 10px 22px; border-radius: 10px; cursor: pointer; }
+  .primary:disabled { opacity: 0.55; cursor: wait; }
+  .hint { color: var(--muted); font-size: 13px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .chip { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer; text-align: start; max-width: 100%; }
+  .chip:hover { border-color: var(--accent); color: var(--accent); }
+  .chip .tag { font-size: 11px; color: var(--muted); margin-inline-end: 6px; text-transform: uppercase; }
+  .answer { font-size: 17px; white-space: pre-wrap; }
+  .cite { display: inline-block; background: var(--accent-soft); color: var(--accent); border-radius: 6px; padding: 0 6px; font-size: 14px; font-weight: 600; cursor: pointer; border: 0; font-family: inherit; }
+  .status { display: flex; gap: 10px; align-items: center; padding: 10px 14px; border-radius: 10px; font-size: 15px; margin-bottom: 12px; }
+  .status.ok { background: var(--ok-soft); color: var(--ok); }
+  .status.warn { background: var(--warn-soft); color: var(--warn); }
+  details { border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin-top: 10px; background: var(--card); }
+  details[open] { border-color: var(--accent); }
+  summary { cursor: pointer; font-weight: 600; }
+  .article-text { white-space: pre-wrap; font-size: 15px; margin: 10px 0 4px; }
+  .article-text.ar { direction: rtl; text-align: right; font-size: 17px; }
+  .label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; color: var(--muted); margin-top: 12px; }
+  .steps { list-style: none; padding: 0; margin: 0; counter-reset: s; }
+  .steps li { position: relative; padding: 0 0 14px 40px; counter-increment: s; }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 14px; display: grid; place-items: center; }
+  .steps li.done::before { content: "\2713"; background: var(--ok-soft); color: var(--ok); }
+  .steps li.retry::before { content: "\21BB"; background: var(--warn-soft); color: var(--warn); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 12px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; }
+  .stat b { display: block; font-size: 30px; color: var(--accent); line-height: 1.1; margin-bottom: 6px; }
+  .stat.limit b { color: var(--warn); }
+  .bars { display: grid; gap: 8px; margin: 10px 0; }
+  .barrow { display: grid; grid-template-columns: minmax(140px, 220px) 1fr 52px; gap: 10px; align-items: center; font-size: 14px; }
+  .track { height: 12px; background: #edf1f5; border-radius: 6px; overflow: hidden; }
+  .fill { height: 100%; background: var(--accent); border-radius: 6px; }
+  .fill.grey { background: #a9b4c0; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: start; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  td.num, th.num { text-align: end; font-variant-numeric: tabular-nums; }
+  .flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0 4px; }
+  .flow div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; font-size: 14px; }
+  .flow div b { display: block; color: var(--accent); margin-bottom: 4px; }
+  .disclaimer { background: var(--warn-soft); color: #6d4300; border-radius: 10px; padding: 12px 14px; font-size: 14px; margin-top: 16px; }
+  .spinner { width: 18px; height: 18px; border: 3px solid var(--accent-soft); border-top-color: var(--accent); border-radius: 50%; animation: spin 0.8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: 13px; text-align: center; padding: 20px; }
+  @media (max-width: 600px) { h1 { font-size: 23px; } .barrow { grid-template-columns: 1fr 1fr 44px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="logo">MrLawful<small data-t="tagline"></small></div>
+    <nav role="tablist">
+      <button role="tab" data-tab="ask" aria-selected="true" data-t="tab_ask"></button>
+      <button role="tab" data-tab="how" data-t="tab_how"></button>
+      <button role="tab" data-tab="results" data-t="tab_results"></button>
+      <button role="tab" data-tab="about" data-t="tab_about"></button>
+    </nav>
+    <div class="lang" aria-label="Language">
+      <button data-lang="fr" aria-pressed="true">FR</button>
+      <button data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============ ASK ============ -->
+  <section id="ask">
+    <h1 data-t="ask_title"></h1>
+    <p class="lead" data-t="ask_lead"></p>
+    <div class="card">
+      <label for="q" class="hint" data-t="ask_label"></label>
+      <textarea id="q" dir="auto" maxlength="500"></textarea>
+      <div class="row">
+        <button class="primary" id="go" data-t="ask_button"></button>
+        <span class="hint" data-t="ask_time"></span>
+      </div>
+      <div class="label" data-t="examples"></div>
+      <div class="chips" id="examples"></div>
+    </div>
+    <div id="out"></div>
+    <div class="disclaimer" data-t="disclaimer"></div>
+  </section>
+
+  <!-- ============ HOW ============ -->
+  <section id="how" hidden>
+    <h1 data-t="how_title"></h1>
+    <p class="lead" data-t="how_lead"></p>
+    <div class="flow" id="flow"></div>
+    <h2 data-t="how_why_title"></h2>
+    <div class="card" id="why"></div>
+    <h2 data-t="how_learn_title"></h2>
+    <div class="card"><p data-t="how_learn_1"></p><p data-t="how_learn_2"></p></div>
+    <h2 data-t="how_not_title"></h2>
+    <div class="card"><p data-t="how_not"></p></div>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section id="results" hidden>
+    <h1 data-t="res_title"></h1>
+    <p class="lead" data-t="res_lead"></p>
+    <div class="grid" id="stats"></div>
+    <h2 data-t="res_compare_title"></h2>
+    <div class="card">
+      <p class="hint" data-t="res_compare_hint"></p>
+      <div class="bars" id="compare"></div>
+    </div>
+    <h2 data-t="res_search_title"></h2>
+    <div class="card">
+      <p class="hint" data-t="res_search_hint"></p>
+      <div class="bars" id="search"></div>
+    </div>
+    <details>
+      <summary data-t="res_tech"></summary>
+      <div id="tech"></div>
+    </details>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" hidden>
+    <h1 data-t="about_title"></h1>
+    <p class="lead" data-t="about_lead"></p>
+    <h2 data-t="about_laws"></h2>
+    <div class="card"><table id="laws"></table></div>
+    <h2 data-t="about_team"></h2>
+    <div class="card">
+      <p>Mohamed Seddik Yazidi &middot; Achref Bouka &middot; Siwar Zalfeni</p>
+      <p id="links"></p>
+    </div>
+    <h2 data-t="about_tech"></h2>
+    <div class="card"><ul id="techlist"></ul></div>
+    <div class="disclaimer" data-t="disclaimer"></div>
+  </section>
+</main>
+<footer data-t="footer"></footer>
+
+<script>
+const T = {
+  fr: {
+    tagline: "Le droit tunisien, expliqué simplement",
+    tab_ask: "Poser une question", tab_how: "Comment ça marche", tab_results: "Résultats", tab_about: "À propos",
+    ask_title: "Posez votre question sur le droit tunisien",
+    ask_lead: "En français, en arabe ou en derja (même en lettres latines, comme « nejem nekhdem bla contrat ? »). MrLawful cherche dans les textes de loi officiels et vous répond en citant les articles.",
+    ask_label: "Votre question", ask_button: "Demander", ask_time: "La réponse prend en général 10 à 30 secondes.",
+    examples: "Exemples à essayer",
+    thinking: "MrLawful lit les textes de loi…",
+    answer_found: "Réponse trouvée dans les textes de loi", answer_none: "MrLawful n'a pas trouvé de réponse fiable dans les textes",
+    sources: "Articles cités (cliquez pour lire le texte)", ar_label: "Texte officiel en arabe", fr_label: "Traduction française (pour information)",
+    source_link: "source", how_found: "Comment MrLawful a trouvé cette réponse",
+    err_quota: "Le service d'intelligence artificielle gratuit a atteint sa limite pour aujourd'hui. Réessayez demain, ou essayez un des exemples ci-dessus (ils sont déjà en mémoire).",
+    err_llm: "Le service d'intelligence artificielle ne répond pas (clé manquante ou problème de connexion).",
+    err_net: "Le serveur MrLawful ne répond pas. Est-il bien démarré ?",
+    step_rewrite: "J'ai reformulé votre question avec les mots du droit, en français et en arabe.",
+    step_rewrite_again: "Nouvel essai : j'ai reformulé la question avec d'autres mots.",
+    step_search: "J'ai cherché parmi les 1 039 articles des cinq textes de loi.",
+    step_rank: "J'ai classé les articles trouvés, du plus pertinent au moins pertinent.",
+    step_grade_ok: "Les meilleurs articles parlent bien de votre question.",
+    step_grade_bad: "Les articles trouvés ne répondaient pas vraiment à la question.",
+    step_write: "J'ai rédigé une réponse simple en citant chaque article utilisé.",
+    step_check_ok: "Vérification : chaque phrase de la réponse est appuyée par un article.",
+    step_check_bad: "Vérification : la réponse n'était pas assez fidèle aux articles, je l'ai réécrite.",
+    step_nf: "Les articles ne contiennent pas la réponse : je préfère le dire plutôt que d'inventer.",
+    step_giveup: "Je préfère vous dire que je n'ai pas trouvé plutôt que de risquer une réponse fausse.",
+    disclaimer: "MrLawful donne une information juridique, pas un conseil juridique. Vérifiez toujours le texte officiel (JORT) ou consultez un avocat.",
+    how_title: "Comment fonctionne MrLawful ?",
+    how_lead: "Imaginez un bibliothécaire qui connaît par cœur les codes de loi tunisiens : il comprend votre question, va chercher les bons articles, les lit, puis vous explique ce qu'ils disent — en vous montrant la page exacte.",
+    how_steps: [
+      ["1. Comprendre", "Votre question, même en derja, est traduite en termes juridiques (français et arabe)."],
+      ["2. Chercher", "Deux recherches en parallèle : par mots exacts, et par sens (même si les mots sont différents)."],
+      ["3. Trier", "Un second modèle relit les meilleurs articles et garde les 5 plus pertinents."],
+      ["4. Vérifier", "Si les articles ne conviennent pas, MrLawful recommence avec d'autres mots (2 fois au maximum)."],
+      ["5. Répondre", "La réponse cite chaque article utilisé. Elle est vérifiée avant de vous être montrée."]],
+    how_why_title: "Pourquoi peut-on lui faire confiance ?",
+    how_why: [
+      "<b>Il cite ses sources.</b> Chaque phrase se termine par l'article de loi utilisé, et vous pouvez lire cet article en un clic.",
+      "<b>Il n'invente pas.</b> Il n'a le droit d'utiliser que les articles trouvés. Une vérification automatique rejette les réponses qui ne s'appuient pas sur eux.",
+      "<b>Il sait dire « je ne sais pas ».</b> Si la réponse n'est pas dans les textes, il le dit au lieu d'inventer.",
+      "<b>Le texte arabe fait foi.</b> La version arabe est le texte officiel ; la version française est une traduction pour information."],
+    how_learn_title: "Comment MrLawful a-t-il appris le langage des citoyens ?",
+    how_learn_1: "Les citoyens ne parlent pas comme les juristes : on dit « le patron » et non « l'employeur », et beaucoup écrivent en derja avec des chiffres (« 3andi el 7a9 ? »). Nous avons donc entraîné le moteur de recherche de MrLawful sur plus de 2 500 questions de citoyens, en français, en arabe et en derja, associées au bon article.",
+    how_learn_2: "Après cet entraînement, le moteur trouve plus souvent le bon article (+17 % sur nos questions de test). L'entraînement a été fait gratuitement sur un ordinateur en ligne (Kaggle) en un peu plus d'une minute.",
+    how_not_title: "Ce que MrLawful n'est pas",
+    how_not: "MrLawful n'est pas un avocat. Il explique ce que disent cinq textes de loi ; il ne connaît pas votre situation personnelle ni les autres lois (code pénal, impôts…), et certains textes peuvent avoir été modifiés depuis. Pour une décision importante, consultez un professionnel.",
+    res_title: "Est-ce que MrLawful répond bien ?",
+    res_lead: "Nous l'avons testé sur 66 questions écrites et vérifiées à la main, dont 6 pièges dont la réponse n'est pas dans les textes. Voici ce que nous avons appris, en mots simples.",
+    stat_never: "Réponses appuyées sur la loi", stat_never_d: "Note de fidélité aux articles cités (sur 5).",
+    stat_idk: "Pièges détectés", stat_idk_d: "Questions hors des textes où il a répondu « introuvable ». Une IA seule : 0 sur 6.",
+    stat_find: "Bon article trouvé", stat_find_d: "Part des questions où le bon article est parmi les 5 premiers.",
+    stat_learn: "Gain grâce à l'entraînement", stat_learn_d: "Amélioration de la recherche après l'entraînement sur des questions de citoyens.",
+    stat_limit: "Limite actuelle", stat_limit_d: "Questions en derja où il répond « introuvable » alors que la réponse existe : il est trop prudent. C'est la prochaine amélioration.",
+    res_compare_title: "MrLawful comparé à une IA seule",
+    res_compare_hint: "Note d'exactitude des réponses (sur 5), jugée en comparant avec le vrai article de loi.",
+    sys_no_rag: "IA seule (sans les textes)", sys_rag_base: "MrLawful (moteur de base)", sys_rag_finetuned: "MrLawful (moteur entraîné)",
+    res_search_title: "Trouver le bon article",
+    res_search_hint: "Part des questions où le bon article est parmi les 5 premiers résultats, selon la méthode de recherche.",
+    res_tech: "Pour les lecteurs techniques : tous les chiffres",
+    about_title: "À propos du projet",
+    about_lead: "MrLawful est un projet étudiant d'intelligence artificielle appliquée au droit tunisien. Tout est gratuit et le code est public.",
+    about_laws: "Les textes de loi couverts", about_team: "L'équipe", about_tech: "Pour les ingénieurs",
+    law: "Texte", in_force: "En vigueur", articles: "Articles (AR / FR)", yes: "oui", no: "non (remplacé en 2022)",
+    links: "Liens", report: "Rapport technique (PDF)",
+    footer: "MrLawful — information juridique, pas un conseil juridique.",
+    lang_names: {fr: "français", ar: "arabe", derja: "derja"},
+  },
+  en: {
+    tagline: "Tunisian law, explained simply",
+    tab_ask: "Ask a question", tab_how: "How it works", tab_results: "Results", tab_about: "About",
+    ask_title: "Ask your question about Tunisian law",
+    ask_lead: "In French, Arabic or Tunisian Derja (even in Latin letters, like \"nejem nekhdem bla contrat?\"). MrLawful searches the official legal texts and answers by citing the articles.",
+    ask_label: "Your question", ask_button: "Ask", ask_time: "An answer usually takes 10 to 30 seconds.",
+    examples: "Examples to try",
+    thinking: "MrLawful is reading the legal texts…",
+    answer_found: "Answer found in the legal texts", answer_none: "MrLawful did not find a reliable answer in the texts",
+    sources: "Cited articles (click to read the text)", ar_label: "Official Arabic text", fr_label: "French translation (for information)",
+    source_link: "source", how_found: "How MrLawful found this answer",
+    err_quota: "The free AI service has reached its limit for today. Try again tomorrow, or try one of the examples above (they are already in memory).",
+    err_llm: "The AI service is not responding (missing key or connection problem).",
+    err_net: "The MrLawful server is not responding. Is it running?",
+    step_rewrite: "I rephrased your question with legal terms, in French and in Arabic.",
+    step_rewrite_again: "New attempt: I rephrased the question with different words.",
+    step_search: "I searched the 1,039 articles of the five legal texts.",
+    step_rank: "I ranked the articles found, from most to least relevant.",
+    step_grade_ok: "The best articles are really about your question.",
+    step_grade_bad: "The articles found did not really answer the question.",
+    step_write: "I wrote a simple answer, citing every article used.",
+    step_check_ok: "Check: every sentence of the answer is backed by an article.",
+    step_check_bad: "Check: the answer was not faithful enough to the articles, so I rewrote it.",
+    step_nf: "The articles do not contain the answer: I would rather say so than make something up.",
+    step_giveup: "I would rather tell you I did not find it than risk a wrong answer.",
+    disclaimer: "MrLawful gives legal information, not legal advice. Always check the official text (JORT) or consult a lawyer.",
+    how_title: "How does MrLawful work?",
+    how_lead: "Picture a librarian who knows the Tunisian law books by heart: they understand your question, fetch the right articles, read them, then explain what they say — showing you the exact page.",
+    how_steps: [
+      ["1. Understand", "Your question, even in Derja, is translated into legal terms (French and Arabic)."],
+      ["2. Search", "Two searches at once: by exact words, and by meaning (even when the words differ)."],
+      ["3. Sort", "A second model re-reads the best articles and keeps the 5 most relevant."],
+      ["4. Check", "If the articles don't fit, MrLawful tries again with other words (at most twice)."],
+      ["5. Answer", "The answer cites every article used, and is checked before you see it."]],
+    how_why_title: "Why can you trust it?",
+    how_why: [
+      "<b>It cites its sources.</b> Every sentence ends with the article it comes from, and you can read that article in one click.",
+      "<b>It does not make things up.</b> It may only use the articles it found. An automatic check rejects answers that are not supported by them.",
+      "<b>It can say \"I don't know\".</b> If the answer is not in the texts, it says so instead of inventing one.",
+      "<b>The Arabic text is authoritative.</b> The Arabic version is the official text; the French version is a translation for information."],
+    how_learn_title: "How did MrLawful learn how citizens talk?",
+    how_learn_1: "Citizens don't talk like lawyers: people say \"the boss\", not \"the employer\", and many write Derja with digits (\"3andi el 7a9?\"). So we trained MrLawful's search engine on more than 2,500 citizen questions, in French, Arabic and Derja, each paired with the right article.",
+    how_learn_2: "After this training the engine finds the right article more often (+17% on our test questions). Training ran for free on an online computer (Kaggle) in just over a minute.",
+    how_not_title: "What MrLawful is not",
+    how_not: "MrLawful is not a lawyer. It explains what five legal texts say; it does not know your personal situation or other laws (criminal code, taxes…), and some texts may have been amended since. For an important decision, consult a professional.",
+    res_title: "Does MrLawful answer well?",
+    res_lead: "We tested it on 66 questions written and checked by hand, including 6 trick questions whose answer is not in the texts. Here is what we learned, in plain words.",
+    stat_never: "Answers backed by the law", stat_never_d: "Faithfulness to the cited articles (out of 5).",
+    stat_idk: "Trick questions caught", stat_idk_d: "Questions outside the texts where it answered \"not found\". An AI alone: 0 out of 6.",
+    stat_find: "Right article found", stat_find_d: "Share of questions where the right article is in the top 5.",
+    stat_learn: "Gain from training", stat_learn_d: "Search improvement after training on citizen questions.",
+    stat_limit: "Current limitation", stat_limit_d: "Derja questions where it answers \"not found\" although the answer exists: it is too cautious. This is the next improvement.",
+    res_compare_title: "MrLawful compared with an AI alone",
+    res_compare_hint: "Answer correctness (out of 5), judged against the real law article.",
+    sys_no_rag: "AI alone (no legal texts)", sys_rag_base: "MrLawful (base engine)", sys_rag_finetuned: "MrLawful (trained engine)",
+    res_search_title: "Finding the right article",
+    res_search_hint: "Share of questions where the right article is in the top 5 results, by search method.",
+    res_tech: "For technical readers: all the numbers",
+    about_title: "About the project",
+    about_lead: "MrLawful is a student AI project applied to Tunisian law. Everything is free and the code is public.",
+    about_laws: "Legal texts covered", about_team: "The team", about_tech: "For engineers",
+    law: "Text", in_force: "In force", articles: "Articles (AR / FR)", yes: "yes", no: "no (replaced in 2022)",
+    links: "Links", report: "Technical report (PDF)",
+    footer: "MrLawful — legal information, not legal advice.",
+    lang_names: {fr: "French", ar: "Arabic", derja: "Derja"},
+  }
+};
+const LAW_NAMES = {
+  fr: {constitution_2014: "Constitution de 2014", constitution_2022: "Constitution de 2022", code_travail: "Code du travail",
+       code_statut_personnel: "Code du statut personnel", loi_2004_63: "Loi 2004-63 (données personnelles)"},
+  en: {constitution_2014: "2014 Constitution", constitution_2022: "2022 Constitution", code_travail: "Labour Code",
+       code_statut_personnel: "Personal Status Code", loi_2004_63: "Law 2004-63 (personal data)"}
+};
+const SEARCH_LABELS = {
+  fr: {"BM25 only": "Mots exacts seulement", "dense (base e5)": "Recherche par le sens", "dense (fine-tuned e5)": "Par le sens, moteur entraîné",
+       "hybrid (base)": "Les deux combinées", "hybrid + rerank (base)": "+ tri par un second modèle",
+       "hybrid + fine-tuned + rerank": "+ moteur entraîné", "full pipeline: + query rewrite": "MrLawful complet (+ reformulation)"},
+  en: {"BM25 only": "Exact words only", "dense (base e5)": "Search by meaning", "dense (fine-tuned e5)": "By meaning, trained engine",
+       "hybrid (base)": "Both combined", "hybrid + rerank (base)": "+ sorted by a second model",
+       "hybrid + fine-tuned + rerank": "+ trained engine", "full pipeline: + query rewrite": "Full MrLawful (+ rephrasing)"}
+};
+
+let lang = localStorage.getItem("mrlawful-lang") || "fr";
+let info = null, last = null;
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const t = (k) => T[lang][k];
+const pct = (x) => Math.round(x * 100) + " %";
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-t]").forEach((el) => { el.innerHTML = t(el.dataset.t); });
+  document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
+  $("#q").placeholder = lang === "fr" ? "Ex. : Combien de jours de congé payé ai-je par an ?" : "E.g. How many days of paid leave do I get per year?";
+  $("#flow").innerHTML = t("how_steps").map(([h, d]) => `<div><b>${h}</b>${d}</div>`).join("");
+  $("#why").innerHTML = t("how_why").map((p) => `<p>${p}</p>`).join("");
+  if (info) renderInfo();
+  if (last) renderAnswer(last);
+}
+
+function showTab(name) {
+  document.querySelectorAll("nav button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === name));
+  document.querySelectorAll("main section").forEach((s) => (s.hidden = s.id !== name));
+  window.scrollTo(0, 0);
+}
+
+function stepsFor(path, notFound) {
+  const out = [];
+  let rewrites = 0;
+  path.forEach((node, i) => {
+    const next = path[i + 1];
+    if (node === "rewrite_query") out.push([rewrites++ ? "step_rewrite_again" : "step_rewrite", rewrites > 1 ? "retry" : "done"]);
+    if (node === "retrieve") out.push(["step_search", "done"]);
+    if (node === "rerank") out.push(["step_rank", "done"]);
+    if (node === "grade_documents") out.push(next === "generate" ? ["step_grade_ok", "done"] : ["step_grade_bad", "retry"]);
+    if (node === "generate") out.push(["step_write", "done"]);
+    if (node === "check_grounding") {
+      if (next === "generate") out.push(["step_check_bad", "retry"]);
+      else if (next === undefined) out.push([notFound ? "step_nf" : "step_check_ok", "done"]);
+    }
+    if (node === "give_up") out.push(["step_giveup", "done"]);
+  });
+  return out;
+}
+
+function renderAnswer(r) {
+  const byId = Object.fromEntries(r.citations.map((c) => [c.id, c]));
+  const answer = esc(r.answer).replace(/\[\s*([a-z0-9_]+)\s*,\s*art\.?\s*([0-9]+(?:\s*[a-z]+)?)\s*\]/gi, (m, law, no) => {
+    const id = `${law.toLowerCase()}:${no.trim()}`;
+    return byId[id] ? `<button class="cite" data-open="${id}">${esc(LAW_NAMES[lang][law] || law)}, art. ${esc(no)}</button>` : m;
+  });
+  const status = r.not_found ? `<div class="status warn">${t("answer_none")}</div>` : `<div class="status ok">✓ ${t("answer_found")}</div>`;
+  const cites = r.citations.map((c) => `
+    <details id="art-${c.id.replace(":", "-")}">
+      <summary>${esc(LAW_NAMES[lang][c.law_id] || c.law_id)} — article ${esc(c.article_no)}</summary>
+      ${c.ar ? `<div class="label">${t("ar_label")} ${c.source_ar ? `· <a href="${esc(c.source_ar)}" target="_blank" rel="noopener">${t("source_link")}</a>` : ""}</div>
+                <div class="article-text ar" dir="rtl" lang="ar">${esc(c.ar)}</div>` : ""}
+      ${c.fr ? `<div class="label">${t("fr_label")} ${c.source_fr ? `· <a href="${esc(c.source_fr)}" target="_blank" rel="noopener">${t("source_link")}</a>` : ""}</div>
+                <div class="article-text" lang="fr">${esc(c.fr)}</div>` : ""}
+    </details>`).join("");
+  const steps = stepsFor(r.path, r.not_found).map(([k, cls]) => `<li class="${cls}">${t(k)}</li>`).join("");
+  $("#out").innerHTML = `
+    <div class="card">${status}<div class="answer" dir="auto">${answer}</div>
+      ${r.citations.length ? `<div class="label">${t("sources")}</div>${cites}` : ""}
+    </div>
+    <div class="card"><h3>${t("how_found")}</h3><ol class="steps">${steps}</ol></div>`;
+  $("#out").querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => {
+    const d = document.getElementById("art-" + b.dataset.open.replace(":", "-"));
+    d.open = true; d.scrollIntoView({behavior: "smooth", block: "center"});
+  }));
+}
+
+async function ask(question) {
+  question = (question ?? $("#q").value).trim();
+  if (question.length < 3) return;
+  $("#q").value = question;
+  $("#go").disabled = true;
+  last = null;
+  $("#out").innerHTML = `<div class="card"><div class="row"><div class="spinner"></div><span>${t("thinking")}</span></div></div>`;
+  try {
+    const res = await fetch("/api/ask", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({question})});
+    const data = await res.json();
+    if (!res.ok) {
+      $("#out").innerHTML = `<div class="card"><div class="status warn">${t(data.error === "quota" ? "err_quota" : "err_llm")}</div></div>`;
+    } else { last = data; renderAnswer(data); }
+  } catch (e) {
+    $("#out").innerHTML = `<div class="card"><div class="status warn">${t("err_net")}</div></div>`;
+  }
+  $("#go").disabled = false;
+}
+
+function bar(label, value, max, text, grey) {
+  return `<div class="barrow"><span>${label}</span><div class="track"><div class="fill ${grey ? "grey" : ""}" style="width:${(value / max) * 100}%"></div></div><span class="num">${text}</span></div>`;
+}
+
+function renderInfo() {
+  const g = info.generation, r = info.retrieval, ft = info.finetune;
+  const derja = info.answered_by_language.derja || [0, 1];
+  const refused = derja[1] - derja[0];
+  const gain = r["dense (fine-tuned e5)"].mrr / r["dense (base e5)"].mrr - 1;
+  $("#examples").innerHTML = info.examples.map((e) =>
+    `<button class="chip" dir="auto" data-q="${esc(e.question)}"><span class="tag">${t("lang_names")[e.language]}</span>${esc(e.question)}</button>`).join("");
+  $("#examples").querySelectorAll(".chip").forEach((c) => c.addEventListener("click", () => ask(c.dataset.q)));
+  $("#stats").innerHTML = `
+    <div class="stat"><b>${g.rag_finetuned.faithfulness.toFixed(1)} / 5</b><h3>${t("stat_never")}</h3><p class="hint">${t("stat_never_d")}</p></div>
+    <div class="stat"><b>${Math.round(g.rag_finetuned.abstention * 6)} / 6</b><h3>${t("stat_idk")}</h3><p class="hint">${t("stat_idk_d")}</p></div>
+    <div class="stat"><b>${pct(r["full pipeline: + query rewrite"]["hit@5"])}</b><h3>${t("stat_find")}</h3><p class="hint">${t("stat_find_d")}</p></div>
+    <div class="stat"><b>+${Math.round(gain * 100)} %</b><h3>${t("stat_learn")}</h3><p class="hint">${t("stat_learn_d")}</p></div>
+    <div class="stat limit"><b>${refused} / ${derja[1]}</b><h3>${t("stat_limit")}</h3><p class="hint">${t("stat_limit_d")}</p></div>`;
+  $("#compare").innerHTML = ["no_rag", "rag_base", "rag_finetuned"].map((s) =>
+    bar(t("sys_" + s), g[s].correctness, 5, g[s].correctness.toFixed(2), s === "no_rag")).join("");
+  $("#search").innerHTML = Object.keys(r).map((k) => bar(SEARCH_LABELS[lang][k] || k, r[k]["hit@5"], 1, pct(r[k]["hit@5"]), !k.startsWith("full"))).join("");
+  const f = (x) => (x == null ? "n/a" : x.toFixed(2));
+  $("#tech").innerHTML = `
+    <h3 style="margin-top:14px">Retrieval (60 questions)</h3>
+    <table><tr><th>setup</th><th class="num">Hit@1</th><th class="num">Hit@5</th><th class="num">Recall@10</th><th class="num">MRR@10</th></tr>
+    ${Object.entries(r).map(([k, v]) => `<tr><td>${k}</td><td class="num">${v["hit@1"].toFixed(3)}</td><td class="num">${v["hit@5"].toFixed(3)}</td><td class="num">${v["recall@10"].toFixed(3)}</td><td class="num">${v.mrr.toFixed(3)}</td></tr>`).join("")}</table>
+    <h3 style="margin-top:14px">Generation (66 questions, LLM judge 1-5)</h3>
+    <table><tr><th>system</th><th class="num">correctness</th><th class="num">faithfulness</th><th class="num">relevance</th><th class="num">citation_ok</th><th class="num">cites gold</th><th class="num">ROUGE-L</th><th class="num">abstention</th></tr>
+    ${["no_rag", "rag_base", "rag_finetuned"].map((s) => `<tr><td>${s}</td>${["correctness", "faithfulness", "relevance", "citation_ok", "cites_gold", "rouge_l", "abstention"].map((k) => `<td class="num">${f(g[s][k])}</td>`).join("")}</tr>`).join("")}</table>
+    <h3 style="margin-top:14px">Embedder fine-tuning</h3>
+    <p class="hint">multilingual-e5-small, MultipleNegativesRankingLoss + BM25 hard negatives, ${ft.n_pairs.train} train pairs, ${ft.train_minutes} min on ${ft.device}.
+    Test MRR@10 (held-out articles): ${ft.before.test["test_cosine_mrr@10"].toFixed(3)} → ${ft.after.test["test_cosine_mrr@10"].toFixed(3)}.
+    <a href="/report" target="_blank">${t("report")}</a></p>`;
+  $("#laws").innerHTML = `<tr><th>${t("law")}</th><th>${t("in_force")}</th><th class="num">${t("articles")}</th></tr>` +
+    info.laws.map((l) => `<tr><td>${esc(LAW_NAMES[lang][l.law_id])}<br><span class="hint" dir="rtl" lang="ar">${esc(l.title_ar)}</span></td>
+      <td>${l.in_force ? t("yes") : t("no")}</td><td class="num">${info.counts[l.law_id].ar} / ${info.counts[l.law_id].fr}</td></tr>`).join("");
+  $("#links").innerHTML = `<b>${t("links")} :</b> <a href="${info.links.repo}" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="${info.links.model}" target="_blank" rel="noopener">Hugging Face</a> · <a href="/report" target="_blank">${t("report")}</a>`;
+  $("#techlist").innerHTML = [
+    "Advanced RAG: 200-word chunks with 40-word overlap; BM25 + multilingual-e5 dense retrieval fused with Reciprocal Rank Fusion; LLM query rewriting; cross-encoder reranking (mMiniLM); cited answers with abstention.",
+    "LangGraph: typed state; rewrite → retrieve → rerank → grade (up to 2 rewrite loops) → generate → grounding check (1 regeneration) → give-up path. The path is shown under every answer.",
+    "Evaluation: 66 gold questions from held-out (test) articles only; Hit@k, Recall@k, MRR for 7 retrieval setups; LLM-as-judge + ROUGE-L + abstention for 3 systems.",
+    "Fine-tuning: embedder only (no generative model trained), split by document, free Kaggle T4 GPU, model published on the Hugging Face Hub.",
+    "LLM: one free hosted model (Gemini free tier) behind a single wrapper with pacing, retries and a disk cache."
+  ].map((x) => `<li>${x}</li>`).join("");
+}
+
+document.querySelectorAll("nav button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
+document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => {
+  lang = b.dataset.lang; localStorage.setItem("mrlawful-lang", lang); applyLang();
+}));
+$("#go").addEventListener("click", () => ask());
+$("#q").addEventListener("keydown", (e) => { if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) ask(); });
+const params = new URLSearchParams(location.search);
+if (params.get("lang") in T) lang = params.get("lang");
+applyLang();
+fetch("/api/info").then((r) => r.json()).then((d) => { info = d; renderInfo(); });
+if (["ask", "how", "results", "about"].includes(location.hash.slice(1))) showTab(location.hash.slice(1));  // e.g. /#results
+if (params.get("q")) ask(params.get("q"));  // e.g. /?q=... asks on load (handy for demos)
+</script>
+</body>
+</html>

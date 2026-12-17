@@ -9,3 +9,5 @@ pyyaml
 python-dotenv
 requests
 pytest
+fastapi
+uvicorn
