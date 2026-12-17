@@ -32,7 +32,8 @@ SLUG = "mrlawful-finetune-embedder"
 
 def kaggle(*args: str) -> str:
     """Run a kaggle CLI command and return its output."""
-    done = subprocess.run([sys.executable, "-m", "kaggle", *args], capture_output=True, text=True)
+    done = subprocess.run([sys.executable, "-m", "kaggle", *args], capture_output=True, text=True,
+                          encoding="utf-8", errors="replace")  # Windows default codepage can't decode it
     if done.returncode != 0:
         raise RuntimeError(f"kaggle {' '.join(args)} failed:\n{done.stdout}\n{done.stderr}")
     return done.stdout

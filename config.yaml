@@ -40,7 +40,7 @@ techniques:               # switch each advanced-RAG technique on/off
 
 graph:
   max_rewrites: 2         # extra rewrite loops when the documents are not relevant
-  relevance_threshold: 0.0  # min cross-encoder score of the best document (calibrated, see docs/EVALUATION.md)
+  relevance_threshold: -1.5  # min cross-encoder score of the best document (calibrated, see docs/EVALUATION.md)
 
 llm:
   provider: gemini        # gemini | groq | openrouter | huggingface
