@@ -99,9 +99,9 @@ Generation, 66 questions, LLM judge (1-5) + computed metrics:
 |---|---:|---:|---:|---:|---:|
 | LLM alone (no RAG) | 2.97 | n/a | 0.17 | 0% | 0/6 |
 | RAG, base embedder | 3.20 | 5.00 | 0.97 | 53% | 6/6 |
-| RAG, fine-tuned embedder | pending (free-tier daily quota) | | | | |
+| RAG, fine-tuned embedder | **3.37** | 5.00 | **1.00** | **57%** | 6/6 |
 
-When RAG answers, it is right (correctness 4.88/5); its weakness is refusing too many Derja questions.
+When RAG answers, it is right (correctness 4.9/5); its weakness is refusing too many Derja questions.
 
 Fine-tuned model: [Achrefbouka/mrlawful-e5-small-legal](https://huggingface.co/Achrefbouka/mrlawful-e5-small-legal)
 (trained in 1.2 min on a Kaggle T4). Full tables, per-language results and honest caveats:
