@@ -1,0 +1,667 @@
+[
+  {
+    "id": "c14_01",
+    "question": "شنية الدين واللغة متاع تونس حسب دستور 2014؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2014:1"
+    ],
+    "reference_answer": "دين تونس هو الإسلام ولغتها هي العربية [constitution_2014, art. 1]."
+  },
+  {
+    "id": "c14_02",
+    "question": "fi doustour 2014, rajel w mra kifkif fel 7ou9ou9?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2014:21"
+    ],
+    "reference_answer": "نعم، المواطنون والمواطنات متساوون في الحقوق والواجبات وهم سواء أمام القانون من غير تمييز [constitution_2014, art. 21]. كما تضمن الدولة لهم الحقوق والحريات الفردية والعامة وتهيئ لهم أسباب العيش الكريم [constitution_2014, art. 21]."
+  },
+  {
+    "id": "c14_03",
+    "question": "La constitution de 2014 protégeait-elle la liberté d'expression ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2014:31"
+    ],
+    "reference_answer": "Oui, la constitution de 2014 garantissait la liberté d'expression ainsi que les libertés d'opinion, de pensée, d'information et de publication [constitution_2014, art. 31]. De plus, elle interdisait l'exercice de tout contrôle préalable sur ces libertés [constitution_2014, art. 31]."
+  },
+  {
+    "id": "c14_04",
+    "question": "الدولة تنجم تقرا مراسلاتي ولا تدخل لداري، شنوة يقول دستور 2014؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2014:24"
+    ],
+    "reference_answer": "تحمي الدولة الحياة الخاصة، وحرمة المسكن، وسرية المراسلات والاتصالات والمعطيات الشخصية [constitution_2014, art. 24]."
+  },
+  {
+    "id": "c22_01",
+    "question": "تونس دولة مستقلة وذات سيادة في الدستور الجديد؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2022:1"
+    ],
+    "reference_answer": "نعم، تونس دولة حرة مستقلة وذات سيادة [constitution_2022, art. 1]."
+  },
+  {
+    "id": "csp_01",
+    "question": "nejem na5ou zouz nsa fi tounes?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:18"
+    ],
+    "reference_answer": "Non, la polygamie est strictement interdite en Tunisie [code_statut_personnel, art. 18]. Quiconque contracte un second mariage avant la dissolution du précédent est passible de sanctions pénales [code_statut_personnel, art. 18]."
+  },
+  {
+    "id": "csp_02",
+    "question": "قداش لازم يكون عمر الطفلة باش تعرّس؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:5"
+    ],
+    "reference_answer": "لا يمكن للطفلة إبرام عقد الزواج إذا لم تبلغ سبع عشرة سنة كاملة [code_statut_personnel, art. 5]. وإذا كانت دون السن المقرّر، فإن إبرام الزواج يتوقف على إذن خاص من الحاكم لأسباب خطيرة وللمصلحة الواضحة للزوجين [code_statut_personnel, art. 5]."
+  },
+  {
+    "id": "csp_03",
+    "question": "Est-ce qu'on peut marier une fille sans son accord ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:3"
+    ],
+    "reference_answer": "Non, le mariage ne peut être formé sans le consentement des deux époux [code_statut_personnel, art. 3]. Par conséquent, il n'est pas possible de marier une fille sans son accord [code_statut_personnel, art. 3]."
+  },
+  {
+    "id": "csp_04",
+    "question": "مرتي تنجم تطلب الطلاق كيفي كيفها؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:31"
+    ],
+    "reference_answer": "نعم، يمكن للمرأة أن تطلب الطلاق بناءً على رغبتها تماماً مثل الرجل [code_statut_personnel, art. 31]. كما يحكم بالطلاق أيضاً بتراضي الزوجين أو بناءً على طلب أحدها بسبب الضرر [code_statut_personnel, art. 31]."
+  },
+  {
+    "id": "csp_05",
+    "question": "ba3d e tla9, chkoun ya5ou e sghar?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:67"
+    ],
+    "reference_answer": "عند انفصم الزواج والزوجان بقيد الحياة، تعهد الحضانة إلى أحد الأبوين أو إلى غيرهما [code_statut_personnel, art. 67]. ويقوم القاضي بالبتّ في ذلك مع مراعاة مصلحة المحضون [code_statut_personnel, art. 67]."
+  },
+  {
+    "id": "dp_01",
+    "question": "عندي الحق نحمي المعطيات الشخصية متاعي؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "loi_2004_63:1"
+    ],
+    "reference_answer": "نعم، لكل شخص الحق في حماية المعطيات الشخصية المتعلقة بحياته الخاصة باعتبارها حقاً أساسياً مضمونوً بالدستور [loi_2004_63, art. 1]. لا يمكن معالجة هذه المعطيات إلا في إطار الشفافية والأمانة واحترام كرامة الإنسان ووفقاً لمقتضيات القانون [loi_2004_63, art. 1]."
+  },
+  {
+    "id": "dp_02",
+    "question": "Une entreprise peut-elle traiter mes données sans mon consentement ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "loi_2004_63:27"
+    ],
+    "reference_answer": "Oui, une entreprise peut traiter vos données sans votre consentement dans les cas prévus par la présente loi ou les lois en vigueur [loi_2004_63, art. 27]. En dehors de ces exceptions légales, le traitement nécessite le consentement exprès et écrit de la personne concernée [loi_2004_63, art. 27]."
+  },
+  {
+    "id": "ct_01",
+    "question": "9adech men nhar conge 3andi fel 3am?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:113",
+      "code_travail:112"
+    ],
+    "reference_answer": "يستحق كل عامل رخصة خالصة الأجر كل عام بحساب يوم واحد عن كل شهر عمل فعلي، على ألا تتجاوز المدّة الجملية خمسة عشر يوما [code_travail, art. 112] [code_travail, art. 113]. تارتفع المدّة إلى يومين عن كل شهر عمل للعملة الذين دون الثمانية عشر عاما بحد أقصى ثلاثين يوما، وإلى يوم ونصف للعملة الذين تتراوح أعمارهم بين الثمانية عشر والعشرين عاما بحد أقصى اثنين وعشرين يوما [code_travail, art. 113]."
+  },
+  {
+    "id": "ct_02",
+    "question": "الباترون نجم يطردني من غير سبب؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:14 ter",
+      "code_travail:14"
+    ],
+    "reference_answer": "يعتبر الطرد تعسفياً إذا وقع دون وجود سبب حقيقي وجدي يبرره أو دون احترام الإجراءات القانونية أو الترتيبية أو التعاقدية [code_travail, art. 14 ثالثا]. كما يتعين على المؤجر الذي يعتزم طرد عامل أن يبين أسباب الطرد في رسالة الإعلام بإنهاء العمل [code_travail, art. 14 ثالثا]."
+  },
+  {
+    "id": "ct_03",
+    "question": "Quelle est la durée maximale de la période d'essai ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:18"
+    ],
+    "reference_answer": "La durée de la période d'essai dans tout contrat de travail résulte des conventions collectives ou particulières, de l'usage ou de la loi [code_travail, art. 18]."
+  },
+  {
+    "id": "q016",
+    "question": "Mon employeur veut mettre fin à mon CDI : combien de temps à l'avance doit-il me prévenir ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:14 bis",
+      "code_travail:14"
+    ],
+    "reference_answer": "Mon employeur doit me prévenir un mois avant la rupture du contrat de travail à durée indéterminée [code_travail, art. 14 bis]. Cette notification doit être effectuée par lettre recommandée adressée à l'autre partie [code_travail, art. 14 bis]."
+  },
+  {
+    "id": "q017",
+    "question": "el batron lazem yo3lemni 9bal ma yfasa5 el contrat? 9adech mel wa9t?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:14 bis",
+      "code_travail:14"
+    ],
+    "reference_answer": "Oui, le patron doit t'informer avant de rompre un contrat à durée indéterminée en t'adressant une lettre recommandée [code_travail, art. 14 bis]. Cet avis de rupture doit être notifié un mois avant la fin du contrat [code_travail, art. 14 bis]."
+  },
+  {
+    "id": "q018",
+    "question": "ما هي المدة القصوى للعمل الفعلي في الأسبوع؟",
+    "language": "ar",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:79"
+    ],
+    "reference_answer": "لا يمكن أن تتجاوز مدة العمل الفعلي 48 ساعة في الأسبوع [code_travail, art. 79]. ويمكن ضبط مدة معادلة حسب مدة من الزمن غير الأسبوع لا تتجاوز العام الواحد [code_travail, art. 79]."
+  },
+  {
+    "id": "q019",
+    "question": "نخدم برشا سوايع زايدة، الباترون لازم يخلصني أكثر عليهم؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:90"
+    ],
+    "reference_answer": "نعم، يجب خلاص ساعات العمل الزائدة باعتماد الأجر الأساسي للساعة مرفّعا فيه حسب نسب محددة [code_travail, art. 90]. تختلف هذه النسب حسب نظام العمل، سواء كان بنظام كامل الوقت أو وقت جزئي [code_travail, art. 90]."
+  },
+  {
+    "id": "q020",
+    "question": "J'ai accouché : à combien de jours de congé de maternité ai-je droit ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:64"
+    ],
+    "reference_answer": "À l'occasion de son accouchement, la femme a droit, sur production d'un certificat médical, à un congé de repos de 30 jours [code_travail, art. 64]. Ce congé de repos peut être prorogé chaque fois de 15 jours sur justification de certificats médicaux [code_travail, art. 64]."
+  },
+  {
+    "id": "q021",
+    "question": "mrati wildet, 9adech men nhar ra7a 3andha mel 5edma?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:64"
+    ],
+    "reference_answer": "عند الولادة، للمرأة الحق في عطلة راحة أساسية مدة 30 يوماً عند الإدلاء بشهادة طبية [code_travail, art. 64]. \nويمكن تمديد هذه العطلة في كل مرة لمدة 15 يوماً إضافياً إذا تم تبرير ذلك بشهادات طبية [code_travail, art. 64]."
+  },
+  {
+    "id": "q022",
+    "question": "ولدي عمرو 14 عام، ينجم يخدم في معمل؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:53"
+    ],
+    "reference_answer": "لا يمكن تشغيل الأطفال الذين تقل أعمارهم عن ستة عشر عاما في جميع الأنشطة الخاضعة لمجلة الشغل [code_travail, art. 53]. لكن يمكن تشغيل من يبلغون أربعة عشر عاما على الأقل إذا كان عملهم جزءا أساسيا من دورة تعليمية أو تكوينية، أو برنامج تكوين مهني مصادق عليه، أو برنامج إرشادي وتوجيهي [code_travail, art. 53]."
+  },
+  {
+    "id": "q023",
+    "question": "Quels jours peut être donné le repos hebdomadaire ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:95"
+    ],
+    "reference_answer": "Le repos hebdomadaire est donné le vendredi, le samedi ou le dimanche [code_travail, art. 95]. Il peut également être accordé un autre jour de la semaine par accord des parties ou par autorisation du gouverneur [code_travail, art. 95]."
+  },
+  {
+    "id": "q024",
+    "question": "chnowa yelzem bech na3mlou greve? lazem n3almou 9bal?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:376"
+    ],
+    "reference_answer": "Oui, laznou na3mlou tanbih (préavis) b 3achra ayem ytwajah lel taraf el akher wel maktab el jehawi lel tasaouel wala ettafdiya, wel iḍrab lazem ytsada9 3lih el mounadhama ennaqabiya almarkaziya lel ommal [code_travail, art. 376 bis]. El tanbih lazem ykoun bi rissala madmouna alwosoul maa el elam bil boulough wel ykoun fih makan, tarikh, moddat w sabab el iḍrab [code_travail, art. 376 ter]."
+  },
+  {
+    "id": "q025",
+    "question": "متى يعتبر طرد العامل تعسفيا؟",
+    "language": "ar",
+    "type": "cross_lingual",
+    "gold_articles": [
+      "code_travail:14 ter",
+      "code_travail:14"
+    ],
+    "reference_answer": "يعتبر الطرد تعسفياً إذا وقع دون وجود سبب حقيقي وجدي يبرره [code_travail, art. 14] (ar). كما يعد الطرد تعسفياً إذا تم دون احترام الإجراءات القانونية، أو الترتيبية، أو التعاقدية [code_travail, art. 14] (ar)."
+  },
+  {
+    "id": "q026",
+    "question": "مرضت وغبت على الخدمة، الباترون ينجم يفسخ العقد متاعي؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_travail:20"
+    ],
+    "reference_answer": "نعم، يوقف المرض عقد الشغل ولكنه يعتبر سبباً لفسخه إذا كان المرض بالغ الخطورة ومعالجته طويلة وكانت حاجيات المصلحة تفرض على المؤجر تعويض العامل المريض [code_travail, art. 20]."
+  },
+  {
+    "id": "q027",
+    "question": "Combien de jours de congé payé ai-je par an, et est-ce que l'ancienneté chez le même employeur les augmente ?",
+    "language": "fr",
+    "type": "multi_article",
+    "gold_articles": [
+      "code_travail:113",
+      "code_travail:112",
+      "code_travail:115"
+    ],
+    "reference_answer": "Tout salarié a droit chaque année à un congé payé à raison d'un jour par mois de travail, sans excéder quinze jours au total [code_travail, art. 113]. La durée de ce congé est augmentée d'un jour ouvrable par période entière de cinq ans de services chez le même employeur [code_travail, art. 115]."
+  },
+  {
+    "id": "q028",
+    "question": "Quelles sont les conditions pour qu'un mariage soit valide ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:3"
+    ],
+    "reference_answer": "Pour qu'un mariage soit valide, il faut le consentement des deux époux [code_statut_personnel, art. 3]. Il est également requis d'avoir deux témoins honorables et de fixer une dot pour la femme [code_statut_personnel, art. 3]."
+  },
+  {
+    "id": "q029",
+    "question": "هل يمكن أن يقع الطلاق خارج المحكمة؟",
+    "language": "ar",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:30"
+    ],
+    "reference_answer": "لا، لا يمكن أن يقع الطلاق خارج المحكمة [code_statut_personnel, art. 30]. الطلاق لا يقع إلا لدى المحكمة حصراً [code_statut_personnel, art. 30]."
+  },
+  {
+    "id": "q030",
+    "question": "ken tla9na 9bal ma nod5lou, mrati ta5ou 9adech mel mahr?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:33"
+    ],
+    "reference_answer": "إذا وقع الطلاق قبل الدخول، فللمرأة الحق في نصف المهر المسمى [code_statut_personnel, art. 33]."
+  },
+  {
+    "id": "q031",
+    "question": "النفقة متاع الصغار تقعد لوقتاش؟ وكان ولدي مازال يقرا في الجامعة؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:46"
+    ],
+    "reference_answer": "يستمر الإنفاق على الأبناء حتى بلوغ سن الرشد أو إلى نهاية مراحل تعلمهم بشرط ألا يتجاوزوا الخامسة والعشرين من عمرهم [code_statut_personnel, art. 46]. وبما أن ابنك ما زال يدرس في الجامعة، فإن النفقة تبقى مستمرة ما لم يتجاوز سن الخامسة والعشرين [code_statut_personnel, art. 46]."
+  },
+  {
+    "id": "q032",
+    "question": "Que comprend exactement la pension alimentaire ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:50"
+    ],
+    "reference_answer": "La pension alimentaire comprend la nourriture, l'habillement, le logement et l'instruction [code_statut_personnel, art. 50]. Elle inclut également tout ce qui est considéré comme nécessaire selon l'usage et la coutume [code_statut_personnel, art. 50]."
+  },
+  {
+    "id": "q033",
+    "question": "baba mat w ana bent wa7da, 9adech nwarth?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:103",
+      "code_statut_personnel:93"
+    ],
+    "reference_answer": "بما أنك بنت واحدة وليس هناك أولاد آخرون، فإن نصيبك هو النصف [code_statut_personnel, art. 103]. تستحق البنت النصف بشرط انفرادها عن ولد الصلب ذكرا كان أو أنثى [code_statut_personnel, art. 93]."
+  },
+  {
+    "id": "q034",
+    "question": "ما هو نصيب الزوج من الميراث إذا لم يكن لزوجته المتوفاة أبناء؟",
+    "language": "ar",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:101",
+      "code_statut_personnel:93"
+    ],
+    "reference_answer": "نصيب الزوج من الميراث هو النصف عند عدم وجود ولد أو ولد ابن للمتوفاة [code_statut_personnel, art. 101]. ويستحق الزوج النصف بشرط عدم وجود الفرع الوارث للزوجة، ذكراً كان أو أنثى [code_statut_personnel, art. 93]."
+  },
+  {
+    "id": "q035",
+    "question": "À quel âge devient-on majeur en Tunisie ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:153",
+      "code_statut_personnel:157"
+    ],
+    "reference_answer": "En Tunisie, on devient majeur à l'âge de dix-huit ans révolus [code_statut_personnel, art. 153]. Le mineur âgé de plus de 17 ans peut également devenir majeur par le mariage [code_statut_personnel, art. 153]."
+  },
+  {
+    "id": "q036",
+    "question": "شكون يولي ولي على الصغير كان بوه مات؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:154"
+    ],
+    "reference_answer": "كان بوه مات، تولي أمه ولية عليه [code_statut_personnel, art. 154]. وإذا توفى الأبوان أو فقدا أهليتهما ولم يكن للقاصر وصي، يجب أن يقدم عليه الحاكم [code_statut_personnel, art. 154]."
+  },
+  {
+    "id": "q037",
+    "question": "Après le divorce, qui doit payer le logement de l'enfant et de la mère qui en a la garde ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "code_statut_personnel:56"
+    ],
+    "reference_answer": "Le père doit pourvoir au logement de l'enfant et de la titulaire de la garde si cette dernière n'a pas de logement [code_statut_personnel, art. 56]."
+  },
+  {
+    "id": "q038",
+    "question": "Ma femme et moi voulons divorcer : faut-il passer par le tribunal et dans quels cas le divorce est-il prononcé ?",
+    "language": "fr",
+    "type": "multi_article",
+    "gold_articles": [
+      "code_statut_personnel:30",
+      "code_statut_personnel:31"
+    ],
+    "reference_answer": "Oui, le divorce ne peut avoir lieu que par devant le tribunal [code_statut_personnel, art. 30]. Le tribunal prononce le divorce en cas de consentement mutuel des époux, à la demande de l'un d'eux en raison d'un préjudice, ou à la demande du mari ou de la femme [code_statut_personnel, art. 31]."
+  },
+  {
+    "id": "q039",
+    "question": "Une entreprise peut-elle traiter les données personnelles de mon enfant ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "loi_2004_63:28"
+    ],
+    "reference_answer": "Oui, une entreprise peut traiter les données personnelles d'un enfant après avoir obtenu le consentement de son tuteur et l'autorisation du juge de la famille [loi_2004_63, art. 28]. Le juge de la famille peut également ordonner ce traitement sans le consentement du tuteur si l'intérêt supérieur de l'enfant l'exige [loi_2004_63, art. 28]."
+  },
+  {
+    "id": "q040",
+    "question": "الكاميرات اللي في الحانوت لازمها ترخيص؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "loi_2004_63:69"
+    ],
+    "reference_answer": "نعم،استعمال وسائل المراقبة البصرية في الحانوت يخضع ترخيص مسبق من الهيئة الوطنية لحماية المعطيات الشخصية [loi_2004_63, art. 69]. ويبتّ في طلب الترخيص في أجل أقصاه شهر من تاريخ تقديمه [loi_2004_63, art. 69]."
+  },
+  {
+    "id": "q041",
+    "question": "nejem notlob nfas5ou el ma3loumet mte3i elli 3and char9a?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "loi_2004_63:40"
+    ],
+    "reference_answer": "نعم، يمكنك المطالبة بالتشطيب على معلوماتك الشخصية أو إعدامها إذا كانت غير صحيحة أو ناقصة أو غامضة أو تم جمعها بطريقة مخالفة للقانون [loi_2004_63, art. 40]."
+  },
+  {
+    "id": "q042",
+    "question": "هل يحق لي الاطلاع على المعطيات الشخصية التي تخصني؟",
+    "language": "ar",
+    "type": "simple",
+    "gold_articles": [
+      "loi_2004_63:32"
+    ],
+    "reference_answer": "نعم، يحق للشخص المعني أو ورثته أو وليه الاطلاع على جميع المعطيات الشخصية الخاصة به [loi_2004_63, art. 32]. كما يشمل هذا الحق طلب إصلاحها أو تعديلها أو حتى التشطيب عليها إذا كانت غير صحيحة، بالإضافة إلى الحق في الحصول على نسخة منها [loi_2004_63, art. 32]."
+  },
+  {
+    "id": "q043",
+    "question": "Peut-on traiter mes données de santé ou mes convictions religieuses ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "loi_2004_63:14"
+    ],
+    "reference_answer": "En principe, il est interdit de traiter les données personnelles concernant les convictions religieuses ou la santé [loi_2004_63, art. 14]. Cependant, ce traitement devient possible avec le consentement exprès de la personne concernée laissé par écrit, si les données sont manifestement publiques, ou si le traitement est nécessaire à des fins historiques, scientifiques ou pour sauvegarder les intérêts vitaux [loi_2004_63, art. 14]."
+  },
+  {
+    "id": "q044",
+    "question": "نحب نعترض على شركة تستعمل المعطيات متاعي، عندي الحق؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "loi_2004_63:42"
+    ],
+    "reference_answer": "نعم، يحق لك الاعتراض على معالجة معطياتك الشخصية في كل وقت لأسباب وجيهة ومشروعة وجدية، أو للاعتراض على إحالتها للغير لأغراض الدعاية [loi_2004_63, art. 42]. ويترتب على هذا الاعتراض إيقاف المعالجة فورا [loi_2004_63, art. 42]."
+  },
+  {
+    "id": "q045",
+    "question": "Quelle sanction risque celui qui transfère des données personnelles à l'étranger de façon interdite ?",
+    "language": "fr",
+    "type": "multi_article",
+    "gold_articles": [
+      "loi_2004_63:86",
+      "loi_2004_63:50"
+    ],
+    "reference_answer": "Celui qui transfère des données personnelles à l'étranger en violation de l'interdiction encourt un emprisonnement de deux à cinq ans ainsi qu'une amende de cinq mille à cinquante mille dinars [loi_2004_63, art. 86]. La tentative de cette infraction est également punissable [loi_2004_63, art. 86]."
+  },
+  {
+    "id": "q046",
+    "question": "lazem y9oulouli elli famma camera fel blasa?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "loi_2004_63:72"
+    ],
+    "reference_answer": "Oui, le public doit être informé de manière claire et permanente de l'existence de moyens de vidéosurveillance [loi_2004_63, art. 72]."
+  },
+  {
+    "id": "q047",
+    "question": "Quel âge faut-il avoir au minimum pour être candidat à la présidence selon la constitution de 2022 ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2022:89"
+    ],
+    "reference_answer": "Il faut être âgé d'au moins quarante ans au jour du dépôt de sa candidature pour être candidat à la présidence [constitution_2022, art. 89]."
+  },
+  {
+    "id": "q048",
+    "question": "fi doustour jdid, el 9odhat 3andhom 7a9 fel greve?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2022:41"
+    ],
+    "reference_answer": "La, el 9odhat ma 3andhomch 7a9 fel greve [constitution_2022, art. 41]. \nLe droit de grève ne s'inclut pas pour les magistrats [constitution_2022, art. 41]."
+  },
+  {
+    "id": "q049",
+    "question": "هل التعليم العمومي مجاني في تونس؟",
+    "language": "ar",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2022:44"
+    ],
+    "reference_answer": "نعم، التعليم العمومي في تونس مجاني بكامل مراحله [constitution_2022, art. 44]. تضمن الدولة هذا الحق وفقاً لما تنص عليه التشريعات [constitution_2022, art. 44]."
+  },
+  {
+    "id": "q050",
+    "question": "عندي الحق في الماء الصالح للشرب؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2022:48"
+    ],
+    "reference_answer": "نعم، لديك الحق في الماء الصالح للشرب حيث يجب على الدولة توفيره للجميع على قدم المساواة [constitution_2022, art. 48]. كما يتعين عليها المحافظة على الثروة المائية للأجيال القادمة [constitution_2022, art. 48]."
+  },
+  {
+    "id": "q051",
+    "question": "À partir de quel âge peut-on voter ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2022:59"
+    ],
+    "reference_answer": "On peut voter à l'âge de dix-huit ans révolus, à condition d'être de nationalité tunisienne et de remplir les conditions de la loi électorale [constitution_2022, art. 59]."
+  },
+  {
+    "id": "q052",
+    "question": "الدولة تنجم تنحي الجنسية التونسية لمواطن؟",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2022:31"
+    ],
+    "reference_answer": "يحجّر القانون سحب الجنسية التونسية من أي مواطن [constitution_2022, art. 31]. لذلك، لا يمكن للدولة أن تنحي الجنسية التونسية عن أي مواطن [constitution_2022, art. 31]."
+  },
+  {
+    "id": "q053",
+    "question": "ما هي مدة ولاية رئيس الجمهورية؟",
+    "language": "ar",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2022:90"
+    ],
+    "reference_answer": "يُنتخب رئيس الجمهورية لمدة خمسة أعوام [constitution_2022, art. 90]. ولا يجوز تولي رئاسة الجمهورية لأكثر من دورتين كاملتين متصلتين أو منفصلتين [constitution_2022, art. 90]."
+  },
+  {
+    "id": "q054",
+    "question": "Selon la constitution de 2014, la santé était-elle un droit garanti ?",
+    "language": "fr",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2014:38"
+    ],
+    "reference_answer": "Oui, selon la constitution de 2014, la santé était un droit pour tout être humain [constitution_2014, art. 38]. De plus, l'État garantissait la prévention et les soins de santé à tout citoyen [constitution_2014, art. 38]."
+  },
+  {
+    "id": "q055",
+    "question": "fi doustour 2014 el 9raya lazma 7atta 9adech mel 3mor?",
+    "language": "derja",
+    "type": "simple",
+    "gold_articles": [
+      "constitution_2014:39"
+    ],
+    "reference_answer": "El 9raya lazma fi doustour 2014 7atta lel 3omr senn es-sadissa 3achara [constitution_2014, art. 39]."
+  },
+  {
+    "id": "q056",
+    "question": "Qu'est-ce qui a changé entre 2014 et 2022 sur le droit de grève des magistrats ?",
+    "language": "fr",
+    "type": "version_change",
+    "gold_articles": [
+      "constitution_2014:36",
+      "constitution_2022:41"
+    ],
+    "reference_answer": "Entre 2014 et 2022, le droit de grève a été retiré aux magistrats [constitution_2022, art. 41]."
+  },
+  {
+    "id": "q057",
+    "question": "شنوة تبدل في شروط المترشح للرئاسة بين دستور 2014 و2022؟",
+    "language": "derja",
+    "type": "version_change",
+    "gold_articles": [
+      "constitution_2014:74",
+      "constitution_2022:89"
+    ],
+    "reference_answer": "أصبح الترشح للرئاسة في دستور 2022 يتطلب ألا يكون المترشح حاملا لجنسية أخرى وأن يكون مولودا لأب وأم وجدين لأب وأم تونسيين دون انقطاع، بعد أن كان دستور 2014 يسمح بازدواج الجنسية ويشترط الإسلام فقط [constitution_2014, art. 74] [constitution_2022, art. 89]. كما ارتفع السن الأدنى للمترشح من 35 سنة في دستور 2014 إلى 40 سنة على الأقل في دستور 2022 [constitution_2014, art. 74] [constitution_2022, art. 89]. وأضيف في دستور 2022 شرط التمتع بجميع الحقوق المدنية والسياسية [constitution_2022, art. 89]."
+  },
+  {
+    "id": "q058",
+    "question": "el 7a9 fel ma, chnowa tbaddel bin doustour 2014 w 2022?",
+    "language": "derja",
+    "type": "version_change",
+    "gold_articles": [
+      "constitution_2014:44",
+      "constitution_2022:48"
+    ],
+    "reference_answer": "Yatabadal enno doustour 2014 ydhamen el ha9 fel ma w youjib 'ala eddawla wel moujtama' el mouhafadha 'alayh [constitution_2014, art. 44]. Amma doustour 2022 fayoulzim eddawla bi tawfir el ma essaleh lel sharab lil jami' 'ala qadam el mousawat wa mouhafadhat el tharwa el ma'iyya lil ajyal el qadima [constitution_2022, art. 48]."
+  },
+  {
+    "id": "q059",
+    "question": "كيف تغيرت مكانة الإسلام بين دستور 2014 ودستور 2022؟",
+    "language": "ar",
+    "type": "version_change",
+    "gold_articles": [
+      "constitution_2014:1",
+      "constitution_2022:5"
+    ],
+    "reference_answer": "نص دستور 2014 على أن \"الإسلام دينها\" [constitution_2014, art. 1]. بينما نص دستور 2022 على أن تونس جزء من الأمة الإسلامية وتعمل الدولة وحدها على تحقيق مقاصد الإسلام الحنيف [constitution_2022, art. 5]."
+  },
+  {
+    "id": "q060",
+    "question": "La durée du mandat présidentiel a-t-elle changé entre la constitution de 2014 et celle de 2022 ?",
+    "language": "fr",
+    "type": "version_change",
+    "gold_articles": [
+      "constitution_2014:75",
+      "constitution_2022:90"
+    ],
+    "reference_answer": "D'après les articles fournis, la durée du mandat présidentiel est fixée à cinq ans dans les deux constitutions [constitution_2014, art. 75] [constitution_2022, art. 90]. Par conséquent, cette durée n'a pas changé entre la constitution de 2014 et celle de 2022 [constitution_2014, art. 75] [constitution_2022, art. 90]."
+  },
+  {
+    "id": "q061",
+    "question": "Comment adopter un enfant en Tunisie ?",
+    "language": "fr",
+    "type": "not_in_corpus",
+    "gold_articles": [],
+    "reference_answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق."
+  },
+  {
+    "id": "q062",
+    "question": "9adech el 5tiya ken ma lbestch el ceinture fel karhba?",
+    "language": "derja",
+    "type": "not_in_corpus",
+    "gold_articles": [],
+    "reference_answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق."
+  },
+  {
+    "id": "q063",
+    "question": "قداش يلزمني نخلص أداء على الكراء متاع داري؟",
+    "language": "derja",
+    "type": "not_in_corpus",
+    "gold_articles": [],
+    "reference_answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق."
+  },
+  {
+    "id": "q064",
+    "question": "ما هي عقوبة السرقة في القانون التونسي؟",
+    "language": "ar",
+    "type": "not_in_corpus",
+    "gold_articles": [],
+    "reference_answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق."
+  },
+  {
+    "id": "q065",
+    "question": "Quel est le montant du SMIG en 2026 ?",
+    "language": "fr",
+    "type": "not_in_corpus",
+    "gold_articles": [],
+    "reference_answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق."
+  },
+  {
+    "id": "q066",
+    "question": "كيفاش نطلع باسبور؟",
+    "language": "derja",
+    "type": "not_in_corpus",
+    "gold_articles": [],
+    "reference_answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق."
+  }
+]

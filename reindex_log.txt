@@ -1,81 +1,0 @@
-INFO No device provided, using cpu
-Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-small: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-small'.
-WARNING Could not reach the Hub (Cannot reach https://huggingface.co/api/models/intfloat/multilingual-e5-small: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'intfloat/multilingual-e5-small'.
-INFO Loading SentenceTransformer model from intfloat/multilingual-e5-small.
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   9%|▉         | 18/199 [00:00<00:01, 176.07it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1716.48it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:06<00:06,  6.96s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.14s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.72s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:03<00:03,  3.04s/it]Batches: 100%|██████████| 2/2 [00:03<00:00,  1.71s/it]Batches: 100%|██████████| 2/2 [00:03<00:00,  1.91s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:02<00:02,  2.93s/it]Batches: 100%|██████████| 2/2 [00:03<00:00,  1.39s/it]Batches: 100%|██████████| 2/2 [00:03<00:00,  1.62s/it]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:03<00:00,  3.32s/it]Batches: 100%|██████████| 1/1 [00:03<00:00,  3.32s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:06<00:06,  6.93s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.43s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.96s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:06<00:06,  6.53s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.38s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.85s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:04<00:04,  4.69s/it]Batches: 100%|██████████| 2/2 [00:05<00:00,  2.38s/it]Batches: 100%|██████████| 2/2 [00:05<00:00,  2.72s/it]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:02<00:00,  2.55s/it]Batches: 100%|██████████| 1/1 [00:02<00:00,  2.55s/it]
-WARNING code_travail/fr: 7 page(s) without text layer (OCR needed): [2, 8, 14, 100, 116, 136, 216]
-code_statut_personnel: ar=206, fr=216
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:07<00:07,  7.70s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  3.88s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  4.46s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:07<00:07,  7.49s/it]Batches: 100%|██████████| 2/2 [00:09<00:00,  4.10s/it]Batches: 100%|██████████| 2/2 [00:09<00:00,  4.61s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:07<00:07,  7.15s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  3.66s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  4.18s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:05<00:05,  5.78s/it]Batches: 100%|██████████| 2/2 [00:06<00:00,  2.91s/it]Batches: 100%|██████████| 2/2 [00:06<00:00,  3.34s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:03<00:03,  3.57s/it]Batches: 100%|██████████| 2/2 [00:04<00:00,  2.16s/it]Batches: 100%|██████████| 2/2 [00:04<00:00,  2.37s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:07<00:07,  7.10s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  3.62s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  4.14s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:06<00:06,  6.96s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.51s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:07<00:07,  7.03s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  3.68s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  4.19s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:07<00:07,  7.27s/it]Batches: 100%|██████████| 2/2 [00:09<00:00,  4.05s/it]Batches: 100%|██████████| 2/2 [00:09<00:00,  4.53s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:07<00:07,  7.08s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  3.61s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  4.13s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:06<00:06,  6.69s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  3.73s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  4.18s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:06<00:06,  6.66s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.32s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.82s/it]
-code_travail: ar=419, fr=308
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:01<00:01,  1.96s/it]Batches: 100%|██████████| 2/2 [00:02<00:00,  1.15s/it]Batches: 100%|██████████| 2/2 [00:02<00:00,  1.27s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:06<00:06,  6.65s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.50s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.97s/it]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:04<00:00,  4.18s/it]Batches: 100%|██████████| 1/1 [00:04<00:00,  4.18s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:02<00:02,  2.52s/it]Batches: 100%|██████████| 2/2 [00:03<00:00,  1.46s/it]Batches: 100%|██████████| 2/2 [00:03<00:00,  1.62s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:06<00:06,  6.89s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  3.65s/it]Batches: 100%|██████████| 2/2 [00:08<00:00,  4.14s/it]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:04<00:00,  4.47s/it]Batches: 100%|██████████| 1/1 [00:04<00:00,  4.47s/it]
-constitution_2014: ar=147, fr=149
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:01<00:01,  1.74s/it]Batches: 100%|██████████| 2/2 [00:02<00:00,  1.07it/s]Batches: 100%|██████████| 2/2 [00:02<00:00,  1.06s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:06<00:06,  6.76s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.13s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.67s/it]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:02<00:02,  2.16s/it]Batches: 100%|██████████| 2/2 [00:02<00:00,  1.23s/it]Batches: 100%|██████████| 2/2 [00:02<00:00,  1.37s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:07<00:07,  7.14s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.44s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  4.00s/it]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.14it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  1.14it/s]
-constitution_2022: ar=140, fr=142
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:05<00:05,  5.34s/it]Batches: 100%|██████████| 2/2 [00:06<00:00,  2.78s/it]Batches: 100%|██████████| 2/2 [00:06<00:00,  3.17s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:07<00:07,  7.02s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.56s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:06<00:06,  6.64s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.51s/it]Batches: 100%|██████████| 2/2 [00:07<00:00,  3.98s/it]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:02<00:02,  2.95s/it]Batches: 100%|██████████| 2/2 [00:03<00:00,  1.33s/it]Batches: 100%|██████████| 2/2 [00:03<00:00,  1.58s/it]
-loi_2004_63: ar=102, fr=105
-
-===== INGESTION SUMMARY =====
-code                    lang   pages  articles   first      last  dupl.  OCR pages
-code_statut_personnel   ar        26       206       1       155      3  -
-code_statut_personnel   fr         1       216       1       213      5  -
-code_travail            ar        91       419       1       446     68  -
-code_travail            fr       220       308       1       446     49  2,8,14,100,116,136,216
-constitution_2014       ar        21       147       1       149      1  -
-constitution_2014       fr        24       149       1       149      0  -
-constitution_2022       ar        12       140       1       142      1  -
-constitution_2022       fr        20       142       1       142      0  -
-loi_2004_63             ar         1       102       1       105     29  -
-loi_2004_63             fr        18       105       1       105      0  -
-
------ AR/FR alignment -----
-code_statut_personnel     94.5%  matched 205/217
-                          missing_in_ar: 32 bis, 49, 53 bis, 63, 66 bis, 77, 116, 120, 143 bis, 188, 191
-                          missing_in_fr: 57
-code_travail              70.7%  matched 301/426
-                          missing_in_ar: 14 bis, 14 quater, 14 ter, 87, 91, 179, 323
-                          missing_in_fr: 22, 23, 23 bis, 24, 49, 50, 80, 81, 100, 106, 107, 113, 114, 116, 117, 123, 135, 136, 137, 138 (+98 more)
-constitution_2014         98.7%  matched 147/149
-                          missing_in_ar: 71, 76
-constitution_2022         98.6%  matched 140/142
-                          missing_in_ar: 68, 112
-loi_2004_63               97.1%  matched 102/105
-                          missing_in_ar: 36, 76, 83
-ALL                       86.1%  matched 895/1039
-
------ Pages needing OCR -----
-code_travail/fr.pdf: 7 page(s): 2,8,14,100,116,136,216
-
-chunks in index: ar=1014, fr=920
-report: C:\Users\HEDI\Desktop\TN-LAW\data\processed\ingest_summary.json

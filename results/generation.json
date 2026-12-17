@@ -1,0 +1,1903 @@
+{
+  "summary": {
+    "no_rag": {
+      "faithfulness": null,
+      "correctness": 2.967,
+      "relevance": 5.0,
+      "citation_ok": 0.167,
+      "cites_gold": 0.0,
+      "rouge_l": 0.215,
+      "abstention": 0.0,
+      "_note": "from the completed no_rag run (all 66 questions); its per-question rows were overwritten by a later run. Faithfulness is n/a without retrieval."
+    },
+    "rag_base": {
+      "faithfulness": 5.0,
+      "correctness": 3.2,
+      "relevance": 3.267,
+      "citation_ok": 0.971,
+      "cites_gold": 0.533,
+      "rouge_l": 0.336,
+      "abstention": 1.0
+    },
+    "rag_finetuned": {
+      "_note": "pending: answers for 60/66 questions are cached, judging stopped at the Gemini free-tier daily limit (500 requests). Finish with: python -m src.eval_generation"
+    }
+  },
+  "questions": [
+    {
+      "id": "c14_01",
+      "system": "rag_base",
+      "answer": "حسب دستور 2014، تونس دولة حرة مستقلة، الإسلام دينها والعربية لغتها [constitution_2014, art. 1].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2014:1",
+        "constitution_2022:6",
+        "constitution_2022:5",
+        "constitution_2014:149",
+        "constitution_2022:88"
+      ],
+      "rouge_l": 0.41666666666666663,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "c14_02",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "constitution_2022:75",
+        "constitution_2022:51",
+        "constitution_2014:46",
+        "constitution_2014:49",
+        "constitution_2014:148"
+      ],
+      "rouge_l": 0.04081632653061225,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "c14_03",
+      "system": "rag_base",
+      "answer": "Oui, la constitution de 2014 garantissait les libertés d'opinion, de pensée, d'expression, d'information et de publication [constitution_2014, art. 31]. Aucun contrôle préalable ne pouvait être exercé sur ces libertés [constitution_2014, art. 31].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:30",
+        "constitution_2014:31",
+        "constitution_2022:37",
+        "constitution_2014:35",
+        "constitution_2022:40"
+      ],
+      "rouge_l": 0.7272727272727272,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "c14_04",
+      "system": "rag_base",
+      "answer": "Insufficient evidence: the retrieved articles do not clearly support an answer. / Preuves insuffisantes dans les documents.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding",
+        "generate",
+        "check_grounding",
+        "give_up"
+      ],
+      "retrieved": [
+        "constitution_2014:6",
+        "constitution_2014:24",
+        "constitution_2022:30",
+        "code_travail:386",
+        "constitution_2014:148"
+      ],
+      "rouge_l": 0.0,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "c22_01",
+      "system": "rag_base",
+      "answer": "نعم، تونس دولة حرة، مستقلة وذات سيادة [constitution_2014, art. 1]. كما ينص الدستور على أن تونس دولة حرة ومستقلة وذات سيادة [constitution_2022, art. 1].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:1",
+        "constitution_2014:1",
+        "constitution_2022:4",
+        "constitution_2014:2",
+        "constitution_2022:3"
+      ],
+      "rouge_l": 0.5294117647058825,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "csp_01",
+      "system": "rag_base",
+      "answer": "لا، تعدّد الزوجات ممنوع في تونس [code_statut_personnel, art. 18]. كلّ من يتزوّج وهو في حالة الزوجيّة يعاقب بالسجن أو بخطية [code_statut_personnel, art. 18].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:18",
+        "code_statut_personnel:45",
+        "code_statut_personnel:213",
+        "loi_2004_63:105",
+        "code_statut_personnel:15"
+      ],
+      "rouge_l": 0.23076923076923075,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "csp_02",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:153",
+        "code_statut_personnel:5",
+        "code_travail:58",
+        "code_statut_personnel:213",
+        "code_travail:55"
+      ],
+      "rouge_l": 0.07407407407407407,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "csp_03",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:6",
+        "code_statut_personnel:187",
+        "code_statut_personnel:62",
+        "code_statut_personnel:138",
+        "code_statut_personnel:7"
+      ],
+      "rouge_l": 0.0,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "csp_04",
+      "system": "rag_base",
+      "answer": "اي، مرتك تنجم تطلب الطلاق كيفك تماماً [code_statut_personnel, art. 31]. القانون ينص صراحة على أن الطلاق يكون بطلب من الزوج أو الزوجة [code_statut_personnel, art. 31].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:31",
+        "code_statut_personnel:39",
+        "code_statut_personnel:32",
+        "code_statut_personnel:213",
+        "code_statut_personnel:13"
+      ],
+      "rouge_l": 0.3571428571428571,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "csp_05",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:66",
+        "code_statut_personnel:66 bis",
+        "code_statut_personnel:155",
+        "code_travail:374",
+        "code_statut_personnel:32"
+      ],
+      "rouge_l": 0.044444444444444446,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "dp_01",
+      "system": "rag_base",
+      "answer": "إي، عندك الحق في حماية المعطيات الشخصية المتعلقة بحياتك الخاصة باعتبارها من الحقوق الأساسية المضمونة بالدستور [loi_2004_63, art. 1]. الدّولة زادة تحمي الحياة الخاصّة والمعطيات الشّخصيّة [constitution_2022, art. 30].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "loi_2004_63:1",
+        "loi_2004_63:105",
+        "loi_2004_63:9",
+        "constitution_2022:30",
+        "loi_2004_63:63"
+      ],
+      "rouge_l": 0.3880597014925373,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "dp_02",
+      "system": "rag_base",
+      "answer": "En principe, le traitement de vos données personnelles ne peut se faire qu'avec votre consentement exprès et écrit [loi_2004_63, art. 27]. Cependant, l'entreprise peut s'en passer si le traitement est prévu par la loi ou une convention, s'il est fait dans votre intérêt alors que votre contact est impossible, ou si l'obtention du consentement demande des efforts disproportionnés [loi_2004_63, art. 29].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "loi_2004_63:29",
+        "loi_2004_63:27",
+        "loi_2004_63:30",
+        "loi_2004_63:28",
+        "loi_2004_63:12"
+      ],
+      "rouge_l": 0.23008849557522124,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "ct_01",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:94",
+        "code_travail:118",
+        "code_travail:125",
+        "code_travail:112",
+        "code_travail:114"
+      ],
+      "rouge_l": 0.023809523809523808,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "ct_02",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:413",
+        "code_travail:14",
+        "code_travail:21",
+        "code_travail:411",
+        "code_travail:120"
+      ],
+      "rouge_l": 0.06557377049180328,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "ct_03",
+      "system": "rag_base",
+      "answer": "Il peut être stipulé une période d'essai dont la durée ne saurait être supérieure à trois mois [code_travail, art. 410].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:79",
+        "code_travail:370",
+        "code_travail:349",
+        "code_travail:410",
+        "code_travail:112"
+      ],
+      "rouge_l": 0.24489795918367344,
+      "cites_gold": 0.0,
+      "faithfulness": 5,
+      "correctness": 3,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q016",
+      "system": "rag_base",
+      "answer": "Pour mettre fin à votre CDI, votre employeur doit vous prévenir un mois à l'avance par lettre recommandée [code_travail, art. 14 bis].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:14",
+        "code_travail:370",
+        "code_travail:21",
+        "code_travail:376",
+        "code_travail:14 bis"
+      ],
+      "rouge_l": 0.4262295081967213,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q017",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "code_travail:18",
+        "code_travail:14",
+        "code_travail:21",
+        "code_travail:334",
+        "code_travail:23"
+      ],
+      "rouge_l": 0.0,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q018",
+      "system": "rag_base",
+      "answer": "ما تنجمش مدة العمل الفعلي تتجاوز 48 ساعة في الأسبوع [code_travail, art. 79]. والا تنجم تكون أقل حسب الاتفاقيات أو الترتيبات المعمول بها، على أن ما تقلش على 40 ساعة في الأسبوع [code_travail, art. 79].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:79",
+        "code_travail:90",
+        "code_travail:123",
+        "code_travail:88",
+        "code_travail:114"
+      ],
+      "rouge_l": 0.4545454545454545,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q019",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "code_travail:94",
+        "code_travail:93",
+        "code_travail:88",
+        "code_travail:90",
+        "code_travail:84"
+      ],
+      "rouge_l": 0.0,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q020",
+      "system": "rag_base",
+      "answer": "À l'occasion de votre accouchement, vous avez droit à un congé de repos de 30 jours sur production d'un certificat médical [code_travail, art. 64]. Ce congé peut être prorogé, chaque fois, d'une période de 15 jours sur justification de certificats médicaux [code_travail, art. 64].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:64",
+        "code_travail:122",
+        "code_travail:112",
+        "code_travail:114",
+        "code_travail:118"
+      ],
+      "rouge_l": 0.7446808510638298,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q021",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "code_travail:64",
+        "code_statut_personnel:125",
+        "code_travail:112",
+        "code_travail:122",
+        "code_travail:118"
+      ],
+      "rouge_l": 0.037037037037037035,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q022",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:77",
+        "code_travail:53",
+        "code_travail:58",
+        "code_travail:55",
+        "code_travail:54"
+      ],
+      "rouge_l": 0.028985507246376812,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q023",
+      "system": "rag_base",
+      "answer": "Le repos hebdomadaire est donné le vendredi, le samedi ou le dimanche [code_travail, art. 95]. Il peut aussi être accordé un autre jour de la semaine sur accord des parties ou par autorisation du wali [code_travail, art. 95].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:95",
+        "code_travail:105",
+        "code_travail:97",
+        "code_travail:101",
+        "code_travail:82"
+      ],
+      "rouge_l": 0.9210526315789473,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q024",
+      "system": "rag_base",
+      "answer": "إي, لازمك تبعث تنبيه بعشرة أيام قبل الإضراب للطرف الآخر وللمكتب الجهوي للتصالح أو تفقدية الشغل [code_travail, art. 376]. زيد لازم الإضراب تتم المصادقة عليه من طرف المنظمة النقابية المركزية للعمال أو منظمة المؤجرين المركزية [code_travail, art. 376]. والتنبيه المسبق يوجّه عن طريق رسالة مضمونة الوصول مع الإعلام بالبلوغ [code_travail, art. 376].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:41",
+        "constitution_2014:36",
+        "code_travail:334",
+        "code_travail:376",
+        "constitution_2022:61"
+      ],
+      "rouge_l": 0.10434782608695653,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q025",
+      "system": "rag_base",
+      "answer": "يعتبر الطرد تعسفياً إذا صار من غير وجود سبب حقيقي وجدي يبرره، أو من غير احترام الإجراءات القانونية أو الترتيبية أو التعاقدية [code_travail, art. 14].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:166",
+        "code_travail:163",
+        "code_travail:14 ter",
+        "code_travail:155",
+        "code_travail:14"
+      ],
+      "rouge_l": 0.5517241379310344,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q026",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:20",
+        "code_travail:115",
+        "code_travail:118",
+        "code_travail:120",
+        "code_travail:125"
+      ],
+      "rouge_l": 0.045454545454545456,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q027",
+      "system": "rag_base",
+      "answer": "Tout travailleur a droit à un congé payé déterminé à raison d'un jour par mois de travail [code_travail, art. 112]. La durée de ce congé est augmentée d'un jour ouvrable par période entière de cinq ans de services chez le même employeur [code_travail, art. 115].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:112",
+        "code_travail:115",
+        "code_travail:122",
+        "code_travail:124",
+        "code_travail:118"
+      ],
+      "rouge_l": 0.8712871287128713,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q028",
+      "system": "rag_base",
+      "answer": "Le mariage est formé par le consentement des deux époux [code_statut_personnel, art. 3]. De plus, la présence de deux témoins honorables et la fixation d'une dot pour la femme sont requises pour sa validité [code_statut_personnel, art. 3].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:3",
+        "code_statut_personnel:8",
+        "code_statut_personnel:101",
+        "code_statut_personnel:4",
+        "code_statut_personnel:71"
+      ],
+      "rouge_l": 0.5675675675675677,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q029",
+      "system": "rag_base",
+      "answer": "لا، الطلاق ما ينجمش يصير خارج المحكمة خاطر القانون يفرض باش يوكع قدام المحكمة وحدها [code_statut_personnel, art. 30].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:30",
+        "code_statut_personnel:31",
+        "code_statut_personnel:32",
+        "code_statut_personnel:213",
+        "constitution_2022:117"
+      ],
+      "rouge_l": 0.41025641025641024,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q030",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "code_statut_personnel:213",
+        "code_statut_personnel:33",
+        "code_statut_personnel:22",
+        "code_statut_personnel:28",
+        "code_statut_personnel:76"
+      ],
+      "rouge_l": 0.06666666666666667,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q031",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "code_statut_personnel:52",
+        "code_statut_personnel:32",
+        "code_statut_personnel:56",
+        "code_statut_personnel:46",
+        "code_statut_personnel:53 bis"
+      ],
+      "rouge_l": 0.06666666666666667,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q032",
+      "system": "rag_base",
+      "answer": "La pension alimentaire comprend la nourriture, l'habillement, le logement et l'instruction [code_statut_personnel, art. 50]. Elle comprend aussi tout ce qui est considéré comme nécessaire à l'existence, selon l'usage et la coutume [code_statut_personnel, art. 50].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:50",
+        "code_statut_personnel:37",
+        "code_statut_personnel:53 bis",
+        "code_statut_personnel:32",
+        "code_statut_personnel:51"
+      ],
+      "rouge_l": 0.904109589041096,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q033",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:127",
+        "code_statut_personnel:126",
+        "code_statut_personnel:125",
+        "code_statut_personnel:99",
+        "code_statut_personnel:47"
+      ],
+      "rouge_l": 0.0,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q034",
+      "system": "rag_base",
+      "answer": "الزوج عنده الحق في النصف من ميراث زوجته المتوفاة إذا ما كانش عندها أبناء ولا أبناء ابن [code_statut_personnel, art. 101].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:93",
+        "code_statut_personnel:101",
+        "code_statut_personnel:99",
+        "code_statut_personnel:144",
+        "code_statut_personnel:90"
+      ],
+      "rouge_l": 0.22641509433962265,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q035",
+      "system": "rag_base",
+      "answer": "En Tunisie, on devient majeur à l'âge de dix-huit ans [code_statut_personnel, art. 157]. Le mineur peut également devenir majeur par le mariage s'il dépasse l'âge de 17 ans [code_statut_personnel, art. 153].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:89",
+        "code_statut_personnel:157",
+        "constitution_2014:53",
+        "code_statut_personnel:153",
+        "code_statut_personnel:213"
+      ],
+      "rouge_l": 0.7536231884057971,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q036",
+      "system": "rag_base",
+      "answer": "كان بوه مات، تولي أمه وليّه [code_statut_personnel, art. 154]. وإذا توفى الأبوان ولم يكن للقاصر وصي، يقدم عليه الحاكم [code_statut_personnel, art. 154].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:154",
+        "code_statut_personnel:8",
+        "code_statut_personnel:155",
+        "code_statut_personnel:67",
+        "code_statut_personnel:190"
+      ],
+      "rouge_l": 0.88,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q037",
+      "system": "rag_base",
+      "answer": "Le père doit pourvoir au logement de l'enfant et de la titulaire de la garde si elle n'a pas de logement [code_statut_personnel, art. 56]. Si le père est propriétaire du logement, un droit de maintien dans les lieux est établi au profit de la titulaire de la garde [code_statut_personnel, art. 56]. S'il est astreint à un loyer ou à une pension de logement, il est tenu de continuer à le payer [code_statut_personnel, art. 56].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:56",
+        "code_statut_personnel:60",
+        "code_statut_personnel:67",
+        "code_statut_personnel:62",
+        "code_statut_personnel:38"
+      ],
+      "rouge_l": 0.48076923076923084,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q038",
+      "system": "rag_base",
+      "answer": "Oui, il faut passer par le tribunal pour prononcer le divorce [code_statut_personnel, art. 31]. Le tribunal prononce le divorce en cas de consentement mutuel des époux, à la demande de l'un des époux en raison du préjudice subi, ou à la demande du mari ou de la femme [code_statut_personnel, art. 31].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_statut_personnel:31",
+        "code_statut_personnel:40",
+        "code_statut_personnel:39",
+        "code_statut_personnel:32",
+        "code_statut_personnel:213"
+      ],
+      "rouge_l": 0.7619047619047619,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 0
+    },
+    {
+      "id": "q039",
+      "system": "rag_base",
+      "answer": "Oui, mais cela nécessite d'abord l'obtention du consentement du tuteur et de l'autorisation du juge de la famille [loi_2004_63, art. 28]. Le juge de la famille peut toutefois ordonner le traitement sans ce consentement si l'intérêt supérieur de l'enfant l'exige [loi_2004_63, art. 28].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "loi_2004_63:28",
+        "loi_2004_63:49",
+        "loi_2004_63:17",
+        "loi_2004_63:23",
+        "loi_2004_63:47"
+      ],
+      "rouge_l": 0.6981132075471698,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q040",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "loi_2004_63:71",
+        "loi_2004_63:52",
+        "loi_2004_63:72",
+        "loi_2004_63:69",
+        "loi_2004_63:8"
+      ],
+      "rouge_l": 0.041666666666666664,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q041",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "loi_2004_63:56",
+        "loi_2004_63:35",
+        "loi_2004_63:31",
+        "loi_2004_63:32",
+        "loi_2004_63:47"
+      ],
+      "rouge_l": 0.04761904761904762,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q042",
+      "system": "rag_base",
+      "answer": "نعم، يحق لكل شخص حماية المعطيات الشخصية المتعلقة بحياته الخاصة باعتبارها حقاً أساسياً [loi_2004_63, art. 1]. كما لا يمكن الحدّ من حقك أو حق وليك أو ورثتك في النفاذ إلى هذه المعطيات الشخصية إلا في حالات محددة [loi_2004_63, art. 35].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "loi_2004_63:1",
+        "loi_2004_63:35",
+        "loi_2004_63:47",
+        "loi_2004_63:56",
+        "loi_2004_63:9"
+      ],
+      "rouge_l": 0.32941176470588235,
+      "cites_gold": 0.0,
+      "faithfulness": 5,
+      "correctness": 3,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q043",
+      "system": "rag_base",
+      "answer": "En principe, le traitement des données de santé ou des convictions religieuses est interdit [loi_2004_63, art. 14]. Toutefois, ce traitement devient possible avec le consentement exprès de la personne concernée ou dans d'autres cas précis prévus par la loi [loi_2004_63, art. 14].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "loi_2004_63:14",
+        "loi_2004_63:58",
+        "loi_2004_63:62",
+        "loi_2004_63:12",
+        "loi_2004_63:63"
+      ],
+      "rouge_l": 0.45714285714285713,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q044",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "loi_2004_63:43",
+        "loi_2004_63:105",
+        "loi_2004_63:69",
+        "loi_2004_63:63",
+        "loi_2004_63:15"
+      ],
+      "rouge_l": 0.0784313725490196,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q045",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "loi_2004_63:89",
+        "loi_2004_63:88",
+        "loi_2004_63:50",
+        "loi_2004_63:90",
+        "loi_2004_63:13"
+      ],
+      "rouge_l": 0.0,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q046",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "code_travail:370",
+        "code_travail:174",
+        "code_travail:173",
+        "code_travail:428",
+        "code_travail:69"
+      ],
+      "rouge_l": 0.0,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q047",
+      "system": "rag_base",
+      "answer": "Il faut être âgé de 40 ans au moins au jour du dépôt de sa candidature pour être candidat à la présidence [constitution_2022, art. 89].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2014:74",
+        "constitution_2022:89",
+        "code_travail:58",
+        "code_statut_personnel:46",
+        "constitution_2022:141"
+      ],
+      "rouge_l": 0.88,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q048",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "constitution_2022:41",
+        "code_travail:376",
+        "constitution_2022:106",
+        "code_statut_personnel:161",
+        "constitution_2022:120"
+      ],
+      "rouge_l": 0.048780487804878044,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q049",
+      "system": "rag_base",
+      "answer": "نعم، التعليم العمومي مجاني في تونس بكامل مراحله [constitution_2022, art. 44]. كما أن الدولة تضمن هذا الحق وتسعى لتوفير الإمكانيات الضرورية لجودته [constitution_2022, art. 44].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:1",
+        "constitution_2022:44",
+        "constitution_2014:39",
+        "constitution_2014:16",
+        "constitution_2022:10"
+      ],
+      "rouge_l": 0.6666666666666666,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q050",
+      "system": "rag_base",
+      "answer": "الدولة مسؤولة باش توفر الماء الصالح للشّراب للجميع على قدم المساواة [constitution_2022, art. 48]. كما يجب عليها المحافظة على الثّروة المائية للألجيال القادمة [constitution_2022, art. 48].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:48",
+        "constitution_2014:44",
+        "code_travail:96",
+        "code_statut_personnel:43",
+        "constitution_2014:22"
+      ],
+      "rouge_l": 0.6666666666666667,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q051",
+      "system": "rag_base",
+      "answer": "On peut voter à partir de l'âge de dix-huit ans révolus pour tout citoyen ou citoyenne de nationalité tunisienne remplissant les conditions fixées par la loi électorale [constitution_2022, art. 59].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2014:53",
+        "constitution_2022:59",
+        "constitution_2014:54",
+        "constitution_2022:58",
+        "code_statut_personnel:178"
+      ],
+      "rouge_l": 0.7096774193548386,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q052",
+      "system": "rag_base",
+      "answer": "القانون يحجّر سحب الجنسيّة التونسيّة من أي مواطن [constitution_2022, art. 31]. كما يحجر تغريبه أو تسليمه أو منعه من العودة إلى الوطن [constitution_2022, art. 31].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:31",
+        "constitution_2014:25",
+        "constitution_2014:54",
+        "loi_2004_63:105",
+        "constitution_2022:142"
+      ],
+      "rouge_l": 0.52,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q053",
+      "system": "rag_base",
+      "answer": "مدة ولاية رئيس الجمهورية هي خمسة أعوام [constitution_2022, art. 90]. ولا يجوز تولّي رئاسة الجمهورية لأكثر من دورتين كاملتين متّصلتين أو منفصلتين [constitution_2022, art. 90].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2014:75",
+        "constitution_2022:90",
+        "constitution_2014:84",
+        "constitution_2022:109",
+        "constitution_2014:83"
+      ],
+      "rouge_l": 0.8979591836734694,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q054",
+      "system": "rag_base",
+      "answer": "Oui, selon la constitution de 2014, la santé était un droit pour chaque être humain [constitution_2014, art. 38]. L'État garantissait également la prévention et les soins de santé pour chaque citoyen [constitution_2014, art. 38].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2014:38",
+        "constitution_2022:43",
+        "constitution_2022:27",
+        "constitution_2014:145",
+        "constitution_2022:29"
+      ],
+      "rouge_l": 0.8732394366197184,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q055",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "constitution_2014:149",
+        "code_travail:56",
+        "constitution_2014:148",
+        "constitution_2022:44",
+        "constitution_2014:39"
+      ],
+      "rouge_l": 0.0,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q056",
+      "system": "rag_base",
+      "answer": "Sous la constitution de 2014, le droit de grève était garanti de manière générale [constitution_2014, art. 36]. En revanche, la constitution de 2022 exclut expressément le droit de grève pour les magistrats [constitution_2022, art. 41].",
+      "not_found": false,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:41",
+        "constitution_2014:106",
+        "constitution_2022:121",
+        "constitution_2014:36",
+        "constitution_2022:117"
+      ],
+      "rouge_l": 0.392156862745098,
+      "cites_gold": 1.0,
+      "faithfulness": 5,
+      "correctness": 5,
+      "relevance": 5,
+      "citation_ok": 1
+    },
+    {
+      "id": "q057",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2014:148",
+        "constitution_2014:75",
+        "constitution_2022:90",
+        "constitution_2022:89",
+        "constitution_2014:74"
+      ],
+      "rouge_l": 0.042105263157894736,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q058",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:142",
+        "constitution_2022:141",
+        "constitution_2022:43",
+        "constitution_2014:44",
+        "constitution_2022:127"
+      ],
+      "rouge_l": 0.0,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q059",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:141",
+        "constitution_2014:20",
+        "constitution_2014:145",
+        "constitution_2014:148",
+        "constitution_2022:27"
+      ],
+      "rouge_l": 0.041666666666666664,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q060",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "constitution_2022:141",
+        "constitution_2014:75",
+        "constitution_2022:90",
+        "constitution_2014:148",
+        "constitution_2014:84"
+      ],
+      "rouge_l": 0.0625,
+      "cites_gold": 0.0,
+      "faithfulness": null,
+      "correctness": 1,
+      "relevance": 1,
+      "citation_ok": null
+    },
+    {
+      "id": "q061",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:258",
+        "loi_2004_63:105",
+        "constitution_2014:66",
+        "loi_2004_63:22",
+        "code_statut_personnel:192"
+      ],
+      "abstention": 1.0
+    },
+    {
+      "id": "q062",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "loi_2004_63:96",
+        "loi_2004_63:91",
+        "code_travail:321",
+        "loi_2004_63:94",
+        "code_travail:264"
+      ],
+      "abstention": 1.0
+    },
+    {
+      "id": "q063",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:318",
+        "code_travail:435",
+        "code_travail:365",
+        "code_travail:366",
+        "code_travail:314"
+      ],
+      "abstention": 1.0
+    },
+    {
+      "id": "q064",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:241",
+        "constitution_2022:34",
+        "constitution_2022:25",
+        "code_travail:14",
+        "constitution_2014:107"
+      ],
+      "abstention": 1.0
+    },
+    {
+      "id": "q065",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "generate",
+        "check_grounding"
+      ],
+      "retrieved": [
+        "code_travail:142",
+        "code_travail:121",
+        "code_travail:134",
+        "code_travail:115",
+        "code_travail:371"
+      ],
+      "abstention": 1.0
+    },
+    {
+      "id": "q066",
+      "system": "rag_base",
+      "answer": "Not found in the documents. / Introuvable dans les documents. / لم يتم العثور على الجواب في الوثائق.",
+      "not_found": true,
+      "path": [
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "rewrite_query",
+        "retrieve",
+        "rerank",
+        "grade_documents",
+        "give_up"
+      ],
+      "retrieved": [
+        "code_travail:174",
+        "code_travail:221",
+        "loi_2004_63:105",
+        "code_statut_personnel:203",
+        "code_travail:224"
+      ],
+      "abstention": 1.0
+    }
+  ]
+}

@@ -1,13 +1,11 @@
-pymupdf
-chromadb
+# CPU is enough to run the app; training runs on Kaggle/Colab GPUs.
+# On a CPU-only machine install torch first, smaller:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+langgraph>=0.2
+sentence-transformers>=3.0
 rank_bm25
-sentence-transformers
-mcp[cli]>=1.10,<2
+faiss-cpu
+datasets
+pyyaml
 python-dotenv
-google-genai
 requests
-numpy
 pytest
-streamlit
-fastapi
-uvicorn

@@ -1,16 +1,28 @@
+# environments and caches
 .venv/
+venv/
 __pycache__/
 .pytest_cache/
+.vscode/
+.ipynb_checkpoints/
+
+# secrets - never commit
 .env
-data/raw/**/*.pdf
-data/raw/**/*.txt
-data/chroma_db/*
-data/chroma_ft/
-data/bm25/*
-data/processed/*
-!data/**/.gitkeep
-models/
 kaggle.json
-models/kaggle_output_v2/
-finetune/kaggle_dataset_v2/
-frontend/node_modules/
+access_token
+*.token
+
+# built artifacts (rebuild with src/ingest.py or download from the Kaggle run)
+data/index/
+models/
+kaggle_output/
+training/kaggle/
+*.safetensors
+*.bin
+*.pt
+*.faiss
+*.zip
+data/finetune/pairs/
+kaggle_run.log
+gen_*.log
+hf_upload.log

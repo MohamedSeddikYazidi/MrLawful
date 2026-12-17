@@ -1,48 +1,43 @@
-"""Central configuration loaded from environment / .env."""
+"""Load config.yaml once. All modules read settings from here, so nothing is hard-coded twice."""
 from __future__ import annotations
 
 import json
-import os
+from functools import lru_cache
 from pathlib import Path
 
+import yaml
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parents[1]
-load_dotenv(ROOT / ".env")
-
-RAW_DIR = ROOT / "data" / "raw"
-PROCESSED_DIR = ROOT / "data" / "processed"
-# Each embedding model needs its own vector store: point CHROMA_DIR elsewhere for the fine-tuned run.
-def _project_path(value: str | Path) -> Path:
-    """Relative paths in .env are resolved against the project root, not the current directory."""
-    path = Path(value)
-    return path if path.is_absolute() else ROOT / path
+load_dotenv(ROOT / ".env")  # API keys only
 
 
-CHROMA_DIR = _project_path(os.getenv("CHROMA_DIR", ROOT / "data" / "chroma_db"))
-# One BM25 pickle per language: <BM25_DIR>/bm25_<lang>.pkl
-BM25_DIR = _project_path(os.getenv("BM25_DIR", ROOT / "data" / "bm25"))
-LAWS_PATH = ROOT / "data" / "laws.json"
-LEXICON_PATH = ROOT / "data" / "derja_lexicon.json"
-QUESTIONS_PATH = ROOT / "data" / "evaluation" / "questions.json"
-RESULTS_DIR = ROOT / "results"
-
-COLLECTION_PREFIX = "tn_law"  # one Chroma collection per language: tn_law_ar, tn_law_fr
-LANGS = ("ar", "fr")
-
-EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "intfloat/multilingual-e5-small")
-LLM_PROVIDER = os.getenv("LLM_PROVIDER", "groq").lower()
-LLM_FALLBACK_PROVIDER = os.getenv("LLM_FALLBACK_PROVIDER", "").lower().strip()
-LLM_CALL_DELAY_SECONDS = float(os.getenv("LLM_CALL_DELAY_SECONDS", "4"))
-GROQ_REASONING_EFFORT = os.getenv("GROQ_REASONING_EFFORT", "low")  # gpt-oss models: low | medium | high
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
-GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
-OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "llama3.1")
+@lru_cache(maxsize=1)
+def load() -> dict:
+    """The parsed config.yaml as a nested dict."""
+    return yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
 
 
-def load_laws() -> dict[str, dict]:
-    """Return the law registry {law_id: {...}} from data/laws.json."""
-    return {law["law_id"]: law for law in json.loads(LAWS_PATH.read_text(encoding="utf-8"))}
+def path(name: str) -> Path:
+    """Absolute path of `paths.<name>` (config paths are relative to the project root)."""
+    return ROOT / load()["paths"][name]
+
+
+def read_jsonl(file: Path) -> list[dict]:
+    """Read a JSON-lines file (one JSON object per line)."""
+    with open(file, encoding="utf-8") as f:
+        return [json.loads(line) for line in f if line.strip()]
+
+
+def write_jsonl(file: Path, rows: list[dict]) -> None:
+    """Write rows as JSON lines, creating the parent folder."""
+    file.parent.mkdir(parents=True, exist_ok=True)
+    with open(file, "w", encoding="utf-8") as f:
+        for row in rows:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
+def write_json(file: Path, data: object) -> None:
+    """Write pretty JSON (UTF-8, Arabic kept readable)."""
+    file.parent.mkdir(parents=True, exist_ok=True)
+    file.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
