@@ -103,22 +103,28 @@ rule plus the grounding check are the next safety nets. Caveat: calibrated on th
 |---|---:|---:|---:|---:|---:|---:|---:|
 | no RAG (LLM alone) | 2.97 | n/a | 5.00 | 0.17 | 0.00 | 0.22 | 0/6 |
 | RAG, base embedder | **3.20** | **5.00** | 3.27 | **0.97** | **0.53** | **0.34** | **6/6** |
-| RAG, fine-tuned embedder | *pending* | | | | | | |
+| RAG, fine-tuned embedder | **3.37** | **5.00** | **3.40** | **1.00** | **0.57** | **0.34** | **6/6** |
 
-**RAG with the fine-tuned embedder is not reported yet.** Its answers to the 60 answerable questions
-are generated and cached, but the run hit the Gemini free tier's **daily limit (500 requests)** before
-the judge could score them. After the quota resets, `python -m src.eval_generation` finishes it
-(about 100 new calls; everything else is served from the cache). It was not run with another
-model, because mixing judges would make the comparison unfair.
+The whole comparison uses the same answer model and the same judge. The fine-tuned row was finished
+the day after the others (the free tier allows 500 requests a day); thanks to the cache it needed only 42 new calls.
 
-What the table says:
+Answered vs refused, on the 60 answerable questions:
+
+| system | answered | correctness when answering | refused: LLM said NOT_FOUND | refused: grading rejected docs | refused: grounding failed twice |
+|---|---:|---:|---:|---:|---:|
+| RAG, base | 34 | 4.88 | 14 | 11 | 1 |
+| RAG, fine-tuned | 36 | 4.94 | 15 | 9 | 0 |
+
+What the tables say:
 - **The LLM alone sounds helpful but is often wrong**: relevance 5.0 (it always answers) but correctness
   2.97, it never cites a correct article, and it "answers" all 6 questions whose answer is not in the texts.
-- **RAG is safe and precise when it answers**: on the 34 answerable questions it answered, correctness is
-  **4.88 / 5** and 94% cite the gold article; faithfulness is 5.0 and it refused all 6 out-of-corpus questions.
-- **But RAG refuses too often** (26 of 60 answerable questions): 14 times the LLM returned NOT_FOUND, 11
-  times `grade_documents` rejected the articles even after 2 rewrites, once the grounding check failed twice.
-  22 of the 26 refusals are Derja questions, and in 18 of them the gold article *was* among the 5
-  retrieved, so the answer prompt is too strict. This lowers the average correctness and relevance.
+- **RAG is safe and precise when it answers**: correctness 4.88-4.94 / 5 on the questions it answers,
+  94% cite the gold article, faithfulness 5.0, and it refuses all 6 out-of-corpus questions.
+- **The fine-tuned embedder helps a little end to end**: correctness 3.20 -> 3.37, citation_ok 0.97 -> 1.00,
+  2 more questions answered, fewer Derja refusals (22 -> 18). The gain is small, as expected from the
+  retrieval gain (MRR +0.05 in the full pipeline), and 2 questions is within noise on a 60-question set.
+- **But RAG refuses too often** (24-26 of 60 answerable questions), mostly on Derja. In 15-18 of these
+  refusals the gold article *was* among the 5 retrieved, so the answer prompt's NOT_FOUND rule is too
+  strict. This, not retrieval, is what holds the average correctness and relevance down.
   Next steps (not done, to avoid tuning on the test set): a looser NOT_FOUND rule in the prompt, a
   threshold tuned on a separate validation set, more Derja training questions.
