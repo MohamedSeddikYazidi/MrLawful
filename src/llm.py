@@ -47,7 +47,12 @@ def _load_cache() -> dict[str, str]:
 
 
 def _save_cache() -> None:
-    config.write_json(config.path("llm_cache"), _load_cache())
+    """Merge with the file on disk first, so two processes running at once never erase each other's answers."""
+    file = config.path("llm_cache")
+    on_disk = json.loads(file.read_text(encoding="utf-8")) if file.exists() else {}
+    on_disk.update(_load_cache())
+    _load_cache().update(on_disk)
+    config.write_json(file, on_disk)
 
 
 def _pace() -> None:
