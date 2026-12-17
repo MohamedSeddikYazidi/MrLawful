@@ -68,6 +68,9 @@ class Retriever:
         self.chunks = config.read_jsonl(index_dir / "chunks.jsonl")
         self.vectors = faiss.read_index(str(index_dir / "vectors.faiss"))
         self.model = (index_dir / "model.txt").read_text(encoding="utf-8").strip()
+        local = config.ROOT / config.load()["finetune"]["output_dir"]  # same model, already on disk
+        if self.model == config.load()["embedding"]["finetuned_model"] and local.exists():
+            self.model = str(local)
         self.bm25 = BM25Okapi([tokenize(c["text"]) for c in self.chunks])
         self.cfg = config.load()["retrieval"]
 
