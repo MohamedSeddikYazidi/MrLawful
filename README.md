@@ -122,3 +122,9 @@ training/              pairs, fine-tuning,   src/eval_*.py         evaluations
 
 Previous version of the project (FastAPI + React app, MCP server, PDF parsing, Arabizi
 transliterator): git tag [`v1-original`](../../tree/v1-original).
+
+## Authors
+
+- [Mohamed Seddik Yazidi](https://github.com/MohamedSeddikYazidi)
+- [Achref Bouka](https://github.com/achrefbooka)
+- [Siwar Zalfeni](https://github.com/SiwarZalfeni01)
